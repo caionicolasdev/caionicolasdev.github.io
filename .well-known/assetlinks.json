@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.caionicolasdev.angel",
+    "sha256_cert_fingerprints": ["81:A2:F4:F3:F0:D7:71:C3:56:11:BA:C5:0E:65:DF:97:6A:EA:94:49:F3:9B:95:47:5E:3D:29:9F:87:2B:90:0C"]
+  }
+}]
