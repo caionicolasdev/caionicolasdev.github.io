@@ -6,7 +6,11 @@
 <title>Incursion — notas, estudos, agenda e código num lugar só</title>
 <meta name="description" content="Incursion junta notas, estudos, tarefas, calendário, programação e inteligência artificial num aplicativo só. Baixe para Windows e Android ou use no navegador.">
 <meta name="theme-color" content="#070707">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:title" content="Incursion">
+<meta property="og:description" content="Notas, estudos, agenda e código num lugar só, com a IA que você escolher.">
+<meta property="og:image" content="https://caionicolasdev.github.io/incursion/img/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="img/icone.png">
 <style>
 @font-face{font-family:Incursion;src:url(fonts/Incursion-Light.woff2) format("woff2");font-weight:300;font-display:swap}
@@ -41,7 +45,7 @@ header .btn{height:38px;padding:0 14px}
 @media(max-width:640px){header nav a.lk{display:none}}
 </style>
 <header><div class="wrap">
-  <a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d61"/><stop offset="1" stop-color="#8f0c21"/></linearGradient></defs><circle cx="16" cy="16" r="10.5" fill="none" stroke="url(#lg)" stroke-width="2.4"/><path d="M5 27 L23.5 8.5" stroke="#fff" stroke-width="2.2"/><circle cx="23.5" cy="8.5" r="2.4" fill="#fff"/></svg>INCURSION</a>
+  <a class="brand" href="./"><img src="img/marca.png" width="28" height="28" alt="" style="border-radius:7px">INCURSION</a>
   <nav><a class="lk" href="#areas">Áreas</a><a class="lk" href="#download">Download</a><a class="lk" href="#perguntas">Perguntas</a><a class="btn" href="app/">Abrir o app</a></nav>
 </div></header>
 
@@ -51,11 +55,15 @@ header .btn{height:38px;padding:0 14px}
 .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.04;font-weight:300;max-width:13ch}
 .hero p{color:var(--tx2);font-size:19px;max-width:54ch;margin:22px 0 30px}
 .hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:40px;align-items:center}
+.hero-logo{width:100%;height:auto;filter:drop-shadow(0 0 40px rgba(255,52,76,.25))}
+@media(max-width:860px){.hero-top{grid-template-columns:1fr}.hero-logo{max-width:240px;order:-1;margin:0 auto -10px}}
 .shot{margin-top:56px;border-radius:18px;border:1px solid var(--line2);overflow:hidden;box-shadow:0 40px 120px -30px rgba(255,52,76,.35),0 30px 80px rgba(0,0,0,.7)}
 .shot img{display:block;width:100%;height:auto}
 .alpha{display:inline-block;font-size:13px;color:var(--tx2);border:1px solid var(--line2);border-radius:999px;padding:3px 12px;margin-bottom:22px}
 </style>
 <section class="hero"><div class="wrap">
+  <div class="hero-top"><div>
   <span class="alpha">Versão 0.2 alpha, em construção</span>
   <h1>Estude, organize, crie e programe no mesmo lugar.</h1>
   <p>Notas, estudos, tarefas, agenda e código conectados entre si, com a inteligência artificial que você escolher trabalhando em todas as áreas.</p>
@@ -63,6 +71,7 @@ header .btn{height:38px;padding:0 14px}
     <a class="btn pri" href="#download"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar o Incursion</a>
     <a class="btn" href="app/">Usar no navegador</a>
   </div>
+  </div><img class="hero-logo" src="img/logo-nome.webp" width="720" height="842" alt="Logo do Incursion: uma esfera vermelha brilhante atravessada por outra, com o nome embaixo"></div>
   <div class="shot"><img src="img/app-inicio.webp" width="1600" height="960" alt="Tela inicial do Incursion no fundo preto, com a agenda de hoje e os cartões das áreas"></div>
 </div></section>
 
@@ -121,12 +130,12 @@ details ol{color:var(--tx2);font-size:15.5px;padding-left:20px;margin:10px 0 2px
   <div class="dl">
     <div class="card" data-os="win">
       <h3>Windows 10 e 11</h3>
-      <p>Incursion.exe, 6,5 MB. É só baixar e abrir, sem instalação.</p>
+      <p>Incursion.exe, 6,6 MB. É só baixar e abrir, sem instalação.</p>
       <a class="btn pri" href="download/Incursion.exe" download><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar para Windows</a>
     </div>
     <div class="card" data-os="android">
       <h3>Android</h3>
-      <p>Incursion.apk, menos de 100 KB.</p>
+      <p>Incursion.apk, menos de 1 MB.</p>
       <div class="qr"><img src="img/qr.svg" alt="QR code para baixar o Incursion no celular"><div><b>Está no computador?</b><span>Aponte a câmera do celular para o código e baixe direto nele.</span></div></div>
       <details><summary>Como instalar o APK</summary><ol><li>Toque em Baixar para Android e abra o arquivo baixado.</li><li>Se o celular pedir, permita instalar apps desta fonte e volte.</li><li>Toque em Instalar.</li></ol></details>
       <a class="btn pri" href="download/Incursion.apk" download><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar para Android</a>
