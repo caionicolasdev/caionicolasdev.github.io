@@ -1,0 +1,11 @@
+{
+  "name": "Incursion",
+  "short_name": "Incursion",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "lang": "pt-BR",
+  "icons": [{ "src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incursion — notas, estudos, agenda e código num lugar só</title>
+<meta name="description" content="Incursion junta notas, estudos, tarefas, calendário, programação e inteligência artificial num aplicativo só. Baixe para Windows e Android ou use no navegador.">
+<meta name="theme-color" content="#070707">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="img/icone.png">
+<style>
+@font-face{font-family:Incursion;src:url(fonts/Incursion-Light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Incursion;src:url(fonts/Incursion-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Incursion;src:url(fonts/Incursion-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--bg:#070707;--bg2:#0e0e0e;--card:#151515;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--tx:#f3f3f3;--tx2:#a6a6a6;--tx3:#6d6d6d;--ac:#8f0c21;--ac2:#b3132c;--glow:#ff4d61}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.6 Incursion,system-ui,sans-serif;font-feature-settings:"ss01";-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-feature-settings:normal;font-weight:400;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:12px;border:1px solid var(--line2);background:var(--card);text-decoration:none;font-weight:500;white-space:nowrap;transition:background .15s}
+.btn:hover{background:#1f1f1f}
+.btn.pri{background:linear-gradient(180deg,var(--ac2),var(--ac));border-color:rgba(255,77,97,.4);box-shadow:0 10px 30px -10px rgba(255,52,76,.6),inset 0 1px 0 rgba(255,255,255,.18);color:#fff}
+.btn.pri:hover{background:linear-gradient(180deg,#d01a35,var(--ac2))}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--glow);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(7,7,7,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;letter-spacing:.18em;font-size:14px;font-weight:500;font-feature-settings:normal}
+header nav{margin-left:auto;display:flex;gap:6px;align-items:center}
+header nav a.lk{color:var(--tx2);text-decoration:none;padding:8px 12px;border-radius:8px}
+header nav a.lk:hover{color:var(--tx)}
+header .btn{height:38px;padding:0 14px}
+@media(max-width:640px){header nav a.lk{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d61"/><stop offset="1" stop-color="#8f0c21"/></linearGradient></defs><circle cx="16" cy="16" r="10.5" fill="none" stroke="url(#lg)" stroke-width="2.4"/><path d="M5 27 L23.5 8.5" stroke="#fff" stroke-width="2.2"/><circle cx="23.5" cy="8.5" r="2.4" fill="#fff"/></svg>INCURSION</a>
+  <nav><a class="lk" href="#areas">Áreas</a><a class="lk" href="#download">Download</a><a class="lk" href="#perguntas">Perguntas</a><a class="btn" href="app/">Abrir o app</a></nav>
+</div></header>
+
+<style>
+.hero{padding:72px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:-10%;top:-30%;width:70%;height:90%;background:radial-gradient(closest-side,rgba(179,19,44,.35),transparent);pointer-events:none}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.04;font-weight:300;max-width:13ch}
+.hero p{color:var(--tx2);font-size:19px;max-width:54ch;margin:22px 0 30px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.shot{margin-top:56px;border-radius:18px;border:1px solid var(--line2);overflow:hidden;box-shadow:0 40px 120px -30px rgba(255,52,76,.35),0 30px 80px rgba(0,0,0,.7)}
+.shot img{display:block;width:100%;height:auto}
+.alpha{display:inline-block;font-size:13px;color:var(--tx2);border:1px solid var(--line2);border-radius:999px;padding:3px 12px;margin-bottom:22px}
+</style>
+<section class="hero"><div class="wrap">
+  <span class="alpha">Versão 0.2 alpha, em construção</span>
+  <h1>Estude, organize, crie e programe no mesmo lugar.</h1>
+  <p>Notas, estudos, tarefas, agenda e código conectados entre si, com a inteligência artificial que você escolher trabalhando em todas as áreas.</p>
+  <div class="acts">
+    <a class="btn pri" href="#download"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar o Incursion</a>
+    <a class="btn" href="app/">Usar no navegador</a>
+  </div>
+  <div class="shot"><img src="img/app-inicio.webp" width="1600" height="960" alt="Tela inicial do Incursion no fundo preto, com a agenda de hoje e os cartões das áreas"></div>
+</div></section>
+
+<style>
+#areas{padding:90px 0}
+#areas h2,.sec h2{font-size:clamp(30px,4vw,44px);line-height:1.08;max-width:18ch}
+.lead{color:var(--tx2);max-width:58ch;margin:14px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.f h3{font-size:19px;font-weight:500;font-feature-settings:"ss01";margin:14px 0 6px}
+.f p{margin:0;color:var(--tx2);font-size:15.5px}
+.f i{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#1d1d1d;border:1px solid var(--line)}
+.f i svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px;margin-top:40px}
+.duo figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line2)}
+.duo img{display:block;width:100%;height:auto}
+.duo figcaption{padding:12px 16px;color:var(--tx2);font-size:14.5px;background:var(--bg2)}
+</style>
+<section id="areas"><div class="wrap">
+  <h2>Cada área com sua ferramenta. Todas conversando.</h2>
+  <p class="lead">Uma tarefa concluída atualiza sua meta, uma aula vira nota, uma nota vira flashcard. A Órbita mostra tudo o que está ligado.</p>
+  <div class="grid">
+    <div class="f"><i><svg viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4M2 10h4M2 14h4M2 18h4"/><path d="M21.4 5.6a2 2 0 1 0-2.8-2.8l-5 5-.9 3.6 3.6-.9z"/></svg></i><h3>Notas</h3><p>Pastas, checklists e Markdown, com modo leitura e edição.</p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></i><h3>Estudos</h3><p>Curso, disciplina e tópico, flashcards com revisão espaçada e mapa mental.</p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></i><h3>Agenda e tarefas</h3><p>Mês, agenda do dia e tarefas que aparecem no calendário.</p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 9.6 17.5 6.5M6.5 17.5l3.2-3.2"/></svg></i><h3>Órbita</h3><p>Suas notas, metas, arquivos e conversas ligados num mapa que você arrasta.</p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg></i><h3>Programação</h3><p>Projetos com histórico de versões em leque e ramificações.</p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24"><path d="M9.9 15.5A2 2 0 0 0 8.5 14.1L2.4 12.5a.5.5 0 0 1 0-1l6.1-1.6a2 2 0 0 0 1.4-1.4l1.6-6.1a.5.5 0 0 1 1 0l1.6 6.1a2 2 0 0 0 1.4 1.4l6.1 1.6a.5.5 0 0 1 0 1l-6.1 1.6a2 2 0 0 0-1.4 1.4l-1.6 6.1a.5.5 0 0 1-1 0z"/></svg></i><h3>Sua IA</h3><p>Escolha o modelo, o que ela pode ver e quanto ela pode fazer sozinha.</p></div>
+  </div>
+  <div class="duo">
+    <figure><img src="img/app-orbita.webp" width="1600" height="960" loading="lazy" alt="Órbita com notas, tarefas e compromissos conectados por linhas vermelhas"><figcaption>Órbita no fundo preto</figcaption></figure>
+    <figure><img src="img/app-calendario.webp" width="1600" height="960" loading="lazy" alt="Calendário de dezembro no fundo papel, com a agenda do dia ao lado"><figcaption>Calendário no fundo papel. Também tem o branco.</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+#download{padding:90px 0;background:var(--bg2);border-block:1px solid var(--line)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:22px;font-weight:500;font-feature-settings:"ss01"}
+.card p{margin:0;color:var(--tx2);font-size:15.5px}
+.card .btn{align-self:flex-start;margin-top:auto}
+.card.on{border-color:rgba(255,77,97,.55);box-shadow:0 0 0 1px rgba(255,77,97,.2),0 0 60px -20px rgba(255,52,76,.5)}
+.qr{display:flex;gap:16px;align-items:center;background:#fff;color:#111;border-radius:14px;padding:12px}
+.qr img{width:104px;height:104px;flex:none}
+.qr b{display:block}
+.qr span{font-size:14px;color:#444}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:var(--bg)}
+details summary{cursor:pointer;color:var(--tx)}
+details ol{color:var(--tx2);font-size:15.5px;padding-left:20px;margin:10px 0 2px}
+@media(max-width:700px){.qr{display:none}}
+</style>
+<section id="download"><div class="wrap">
+  <h2 class="sec" style="font-size:clamp(30px,4vw,44px)">Baixe o Incursion</h2>
+  <p class="lead">Grátis. O aplicativo instalado abre sempre a versão mais nova, sem precisar baixar de novo.</p>
+  <div class="dl">
+    <div class="card" data-os="win">
+      <h3>Windows 10 e 11</h3>
+      <p>Incursion.exe, 6,5 MB. É só baixar e abrir, sem instalação.</p>
+      <a class="btn pri" href="download/Incursion.exe" download><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar para Windows</a>
+    </div>
+    <div class="card" data-os="android">
+      <h3>Android</h3>
+      <p>Incursion.apk, menos de 100 KB.</p>
+      <div class="qr"><img src="img/qr.svg" alt="QR code para baixar o Incursion no celular"><div><b>Está no computador?</b><span>Aponte a câmera do celular para o código e baixe direto nele.</span></div></div>
+      <details><summary>Como instalar o APK</summary><ol><li>Toque em Baixar para Android e abra o arquivo baixado.</li><li>Se o celular pedir, permita instalar apps desta fonte e volte.</li><li>Toque em Instalar.</li></ol></details>
+      <a class="btn pri" href="download/Incursion.apk" download><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar para Android</a>
+    </div>
+    <div class="card" data-os="web">
+      <h3>Navegador e iPhone</h3>
+      <p>Funciona em qualquer navegador. No iPhone, abra no Safari e toque em Compartilhar › Adicionar à Tela de Início.</p>
+      <a class="btn" href="app/">Abrir no navegador</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#perguntas{padding:90px 0}
+#perguntas .qs{display:grid;gap:10px;max-width:760px;margin-top:30px}
+#perguntas details p{color:var(--tx2);font-size:15.5px;margin:10px 0 2px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--tx3);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer a{color:var(--tx2);text-decoration:none;margin-left:16px}
+</style>
+<section id="perguntas"><div class="wrap">
+  <h2 style="font-size:clamp(30px,4vw,44px)">Perguntas frequentes</h2>
+  <div class="qs">
+    <details><summary>Onde ficam os meus dados?</summary><p>Por enquanto, só no seu aparelho. A sincronização entre celular e computador ainda está sendo construída.</p></details>
+    <details><summary>Como recebo as atualizações?</summary><p>O aplicativo abre sempre a versão mais nova. Não precisa baixar de novo.</p></details>
+    <details><summary>Preciso pagar alguma IA?</summary><p>Não para usar o app. Para o assistente responder, você conecta a sua própria IA nos Ajustes quando essa parte for liberada.</p></details>
+    <details><summary>O Windows avisou que o arquivo é desconhecido. É seguro?</summary><p>O aviso aparece porque o programa é novo e ainda não tem assinatura paga da Microsoft. Toque em Mais informações › Executar assim mesmo.</p></details>
+    <details><summary>Dá para mudar as cores?</summary><p>Sim. Em Ajustes › Aparência você escolhe o fundo (preto, branco ou papel) e a cor de destaque (vermelho, verde-cinza ou roxo).</p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>Incursion 0.2 alpha</span><span><a href="app/">Abrir o app</a><a href="#download">Download</a></span></div></footer>
+
+<script>
+{
+  const ua = navigator.userAgent
+  const os = /Android/i.test(ua) ? 'android' : /Windows/i.test(ua) ? 'win' : /iPhone|iPad|Mac/i.test(ua) ? 'web' : ''
+  const card = os && document.querySelector('[data-os="' + os + '"]')
+  if (card) { card.classList.add('on'); card.parentNode.prepend(card) }
+  if (new URLSearchParams(location.search).get('d') === 'celular') setTimeout(() => document.getElementById('download').scrollIntoView(), 60)
+}
+</script>
+</body>
+</html>
