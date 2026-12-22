@@ -2,7 +2,7 @@
 <html lang="pt-BR" data-theme="vermelho" data-base="preto">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lFaJPqDVU4tC0LIbf92ZQQD+60T8WSUwi1/FX7Nv6Us=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' data: blob: https: wss: http://localhost:* http://127.0.0.1:*; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; manifest-src 'self'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zTdoKIafpjxnp3zrnXq+TOLV+K0rqW/5RVDYvXi80yU=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' data: blob: https: wss: http://localhost:* http://127.0.0.1:*; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; manifest-src 'self'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0c090b" />
@@ -11,10 +11,13 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <title>Incursion</title>
     <style>
-      html,body{margin:0;height:100%;background:#070707}
-      html[data-base=branco],html[data-base=branco] body{background:#ececec}
+      html,body{margin:0;height:100%;background:var(--boot,#101011)}
+      html[data-base=branco],html[data-base=branco] body{background:#f2f2f3}
       html[data-base=papel],html[data-base=papel] body{background:#e7dfd0}
-      #boot{position:fixed;inset:0;display:grid;place-items:center}
+      #boot{position:fixed;inset:0;z-index:600;display:grid;place-items:center;background:var(--boot,#101011);transition:opacity .36s ease}
+      #boot.saindo{opacity:0;pointer-events:none}
+      html[data-base=branco]:not([style*=boot]) #boot{background:#f2f2f3}
+      #boot .ld-pill{zoom:1.5}
       #boot .ld-pill{width:112px;height:102px;border-radius:70px;background:#151416;display:flex;align-items:center;justify-content:center;box-shadow:0 15px 45px rgba(0,0,0,.25),0 0 0 1px rgba(255,255,255,.06)}
       #boot .ld-front{transform-origin:31px 44px;animation:b-impact 3s ease-in-out infinite}
       #boot .ld-crack{stroke-dasharray:60;stroke-dashoffset:60;animation:b-crack 3s ease-in-out infinite}
@@ -30,14 +33,15 @@
     <script>
       // aberto dentro da página de outro site: some, para ninguém enganar seu clique
       if (window.top !== window.self) document.documentElement.style.display = 'none'
-      // aplica o fundo e a cor salvos antes da primeira pintura, para não piscar
-      try { var s = JSON.parse(localStorage.getItem('incursion-v1') || '{}').state || {}; if (s.base) document.documentElement.dataset.base = s.base; if (s.theme) document.documentElement.dataset.theme = s.theme } catch (e) {}
+      // pinta o fundo do tema em uso antes de o app abrir, para não piscar
+      try { var p = JSON.parse(localStorage.getItem('incursion-pintura') || 'null'); if (p && /^#[0-9a-f]{6}$/i.test(p.bg)) { document.documentElement.dataset.base = p.base; document.documentElement.style.background = p.bg; document.documentElement.style.setProperty('--boot', p.bg) } } catch (e) {}
     </script>
-    <meta name="claude:search" content="Aplicativo escuro de produtividade com notas, estudos com flashcards, calendário, tarefas, Órbita de conexões, automações e versões de código em leque. Tema vermelho com brilhos, fonte JetBrains Mono e barra lateral em três estilos. Parecido com Notion, Obsidian e VS Code juntos." />
-    <script type="module" crossorigin src="./assets/index-CvlXIFKq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B4DB5cC0.css">
+    <meta name="claude:search" content="Aplicativo de produtividade com notas, estudos com flashcards, calendário, tarefas, Órbita de conexões, automações, finanças, metas e programação. Fundo cinza-escuro com destaque vermelho, blocos em relevo e temas que a pessoa troca. Parecido com Notion, Obsidian e VS Code juntos." />
+    <script type="module" crossorigin src="./assets/index-jT9aqNCv.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BIHz2e60.css">
   </head>
   <body>
-    <div id="root"><div id="boot" role="status" aria-label="Carregando o Incursion"><div class="ld-pill"><svg viewBox="0 0 84 84" width="69" height="69" style="overflow:visible"><defs><radialGradient id="bg" cx="30%" cy="25%"><stop stop-color="#311519"/><stop offset=".75" stop-color="#110b0e"/><stop offset="1" stop-color="#080709"/></radialGradient><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7dce1"/><stop offset=".5" stop-color="#ee2549"/><stop offset="1" stop-color="#8d092a"/></linearGradient><filter id="bf" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2"/></filter></defs><circle class="ld-back" cx="22" cy="16" r="12" fill="url(#bg)" stroke="url(#br)" stroke-width="1.3"/><circle cx="48" cy="45" r="32" fill="url(#bg)" stroke="url(#br)" stroke-width="1.5"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="ld-crack" d="M34 33 L40 26 L48 23 L54 15" stroke="#ff536f" stroke-width="1.25"/><path class="ld-crack ld-c2" d="M42 39 L51 34 L59 35 L71 28 M59 35 L63 31" stroke="#ffb5c3" stroke-width="1.15"/><path class="ld-crack ld-c3" d="M42 45 L50 50 L57 48 L68 59 M57 48 L62 43" stroke="#f33357" stroke-width="1.25"/><path class="ld-crack ld-c2" d="M37 52 L42 60 L50 64 L53 72" stroke="#f26b83" stroke-width="1.1"/></g><g class="ld-front"><circle cx="29" cy="43" r="15" fill="url(#bg)" stroke="url(#br)" stroke-width="1.5"/></g><g class="ld-spark"><circle cx="42" cy="40" r="4.5" fill="#ff2854" opacity=".8" filter="url(#bf)"/><circle cx="42" cy="40" r="1.5" fill="#fff0f2"/></g></svg></div></div></div>
+    <div id="boot" role="status" aria-label="Carregando o Incursion"><div class="ld-pill"><svg viewBox="0 0 84 84" width="69" height="69" style="overflow:visible"><defs><radialGradient id="bg" cx="30%" cy="25%"><stop stop-color="#311519"/><stop offset=".75" stop-color="#110b0e"/><stop offset="1" stop-color="#080709"/></radialGradient><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7dce1"/><stop offset=".5" stop-color="#ee2549"/><stop offset="1" stop-color="#8d092a"/></linearGradient><filter id="bf" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2"/></filter></defs><circle class="ld-back" cx="22" cy="16" r="12" fill="url(#bg)" stroke="url(#br)" stroke-width="1.3"/><circle cx="48" cy="45" r="32" fill="url(#bg)" stroke="url(#br)" stroke-width="1.5"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="ld-crack" d="M34 33 L40 26 L48 23 L54 15" stroke="#ff536f" stroke-width="1.25"/><path class="ld-crack ld-c2" d="M42 39 L51 34 L59 35 L71 28 M59 35 L63 31" stroke="#ffb5c3" stroke-width="1.15"/><path class="ld-crack ld-c3" d="M42 45 L50 50 L57 48 L68 59 M57 48 L62 43" stroke="#f33357" stroke-width="1.25"/><path class="ld-crack ld-c2" d="M37 52 L42 60 L50 64 L53 72" stroke="#f26b83" stroke-width="1.1"/></g><g class="ld-front"><circle cx="29" cy="43" r="15" fill="url(#bg)" stroke="url(#br)" stroke-width="1.5"/></g><g class="ld-spark"><circle cx="42" cy="40" r="4.5" fill="#ff2854" opacity=".8" filter="url(#bf)"/><circle cx="42" cy="40" r="1.5" fill="#fff0f2"/></g></svg></div></div>
+    <div id="root"></div>
   </body>
 </html>

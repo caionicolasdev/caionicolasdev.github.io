@@ -25,6 +25,13 @@
     var on = hexLum(t.destaque) > .5 ? '#111111' : '#ffffff'
     el.textContent = ':root{--bg:' + t.fundo + '!important;--side:' + t.lado + '!important;--line:' + t.linha + '!important;--ink:' + t.texto + '!important;--mute:' + t.apagado + '!important;--acc:' + t.destaque + '!important;--on:' + on + '!important}'
       + 'body.stapp #studio .st-exit,#studio .n80-back,.st-sair{display:none!important}'
+      // mesma letra e mesmo acabamento das outras páginas: vermelho só no botão principal
+      + (t.letra ? '@font-face{font-family:"Mona Sans";src:url("' + t.letra + '") format("woff2");font-weight:200 900;font-display:swap}:root{--st-font-ui:"Mona Sans",system-ui,sans-serif!important}' : '')
+      + '.n80{--n80-ac:var(--ink)!important;--n80-font:"Mona Sans",system-ui,sans-serif!important;font-family:"Mona Sans",system-ui,sans-serif}'
+      + '.n80-brand{font-weight:600!important;font-size:17px!important;letter-spacing:-.015em!important}.n80-brand svg{display:none!important}.n80-brand span{color:var(--mute)!important}'
+      + '.n80-head h1{font-weight:600!important;font-size:clamp(22px,2vw,28px)!important;letter-spacing:-.02em!important}.n80-row h2{font-weight:600!important;font-size:18px!important;letter-spacing:-.015em!important}'
+      + '.n80 .n80-more{color:var(--mute)!important;font-weight:500!important}.n80 .n80-formats button span{color:var(--ink)!important;background:var(--side)!important;border:0!important}.n80 .n80-formats button svg{color:var(--ink)!important}'
+      + '.n80-sidebar,.n80-sidebar *{font-family:"Mona Sans",system-ui,sans-serif!important}.n80-sidebar button.n80-primary{border-radius:8px!important;font-weight:600!important}.n80 [data-nav80][aria-current]{background:var(--hov)!important}'
     document.documentElement.dataset.mode = t.claro ? 'light' : 'dark'
   }
   window.__incTema = function () { if (pai) pintar(pai.tema()) }
