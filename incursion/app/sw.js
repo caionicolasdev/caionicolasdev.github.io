@@ -3,7 +3,7 @@
 const V = new URL(self.location.href).searchParams.get('v') || '0'
 const APP = 'incursion-app-' + V, FIXO = 'incursion-fixo-1'
 const RAIZ = new URL('./', self.location.href)
-self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(APP).then(c => c.addAll(['./index.html', './icone-192.png'].map(x => new Request(x, { cache: 'reload' })))).catch(() => {})) })
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(APP).then(c => c.addAll(['./index.html', './caixa.html', './icone-192.png'].map(x => new Request(x, { cache: 'reload' })))).catch(() => {})) })
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('incursion-') && k !== APP && k !== FIXO) await caches.delete(k)
   await self.clients.claim()

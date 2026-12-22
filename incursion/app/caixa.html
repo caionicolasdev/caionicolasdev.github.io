@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- Só esta página libera script solto, e ela não executa nada: apenas abre a caixa isolada (sem acesso às notas e às chaves) onde o código da pessoa roda. -->
+<meta http-equiv="Content-Security-Policy" content="default-src * data: blob: 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval'; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia do código</title>
+<style>html,body{margin:0;height:100%;overflow:hidden}iframe{width:100%;height:100%;border:0;display:block;background:#fff}</style>
+</head>
+<body>
+<script>
+(function () {
+  if (window.parent === window) return
+  var q = null
+  window.addEventListener('message', function (e) {
+    // do app: tem que ser a janela de cima E o mesmo endereço
+    if (e.source === window.parent && e.origin === location.origin && e.data) {
+      if (e.data.caixa === 'oi') window.parent.postMessage({ caixa: 'pronta' }, location.origin)
+      else if (e.data.caixa === 'fim') { if (q) q.remove(); q = null }
+      else if (e.data.caixa === 'dados') { if (q) q.contentWindow.postMessage(e.data.d, '*') }
+      else if (e.data.caixa === 'html') {
+        if (q) q.remove()
+        q = document.createElement('iframe')
+        q.setAttribute('sandbox', 'allow-scripts allow-modals allow-forms allow-popups allow-pointer-lock')
+        q.setAttribute('title', 'Prévia do código')
+        q.srcdoc = String(e.data.html)
+        document.body.append(q)
+      }
+      return
+    }
+    // da caixa: só repassa
+    if (q && e.source === q.contentWindow && e.data && e.data.inc) window.parent.postMessage(e.data, location.origin)
+  })
+  window.parent.postMessage({ caixa: 'pronta' }, location.origin)
+})()
+</script>
+</body>
+</html>
