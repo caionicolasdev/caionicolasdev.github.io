@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cBHI3D0pfITe92AWdZKl0Q0MBQH0b6lnQFzc+HihWHw=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' blob: data: https:; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2hILPbnpyya2B/PUVdEGV04ZoSwixyK4i2kZwDXsJKY=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' blob: data: https:; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Estúdio</title><script src="ponte.js?v=654874eb"></script>
+<title>Estúdio</title><script src="ponte.js?v=9a6751a7"></script>
 <meta name="description" content="Incursion: notas, finanças e agenda com IA, sincronizado entre celular e PC.">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions":["notifications"]}</script>
 <link href="vendor/fonts/jetbrains-mono.css" rel="stylesheet">
@@ -800,7 +800,7 @@ body.stapp{
 @font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(vendor/fonts/inter-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(vendor/fonts/inter-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(vendor/fonts/inter-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(vendor/fonts/inter-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(vendor/fonts/inter-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 /* a interface usa Inter; o design (a página) continua com as fontes dele */
 body.stapp :is(#studio,.st-pop,.st-ctx,.st-pgrid,.mod .card,.st-present .stp-opts){font-family:var(--st-font-ui);letter-spacing:-.006em;-webkit-font-smoothing:antialiased}
@@ -4985,7 +4985,7 @@ const ST_BKS=[['all','Todos os recursos'],['guide','Diretrizes'],['tpls','Modelo
 const ST_TONES=['Amigável','Profissional','Divertido','Inspirador','Direto','Elegante','Jovem','Técnico','Acolhedor','Ousado'];
 const ST_FPAIRS=[['Space Grotesk','Inter'],['Playfair Display','Lato'],['Montserrat','Open Sans'],['Bebas Neue','Poppins'],['DM Serif Display','DM Sans'],['Fraunces','Work Sans'],['Anton','Rubik'],['Syne','Manrope'],['Cinzel','Lora'],['Fredoka','Nunito'],['Unbounded','Plus Jakarta Sans'],['Cormorant Garamond','Raleway']];
 let stBKSec='all',stBKFont=null;
-function stBKOpen(sec){stBKSec=sec||stBKSec||'all';const r=stRoot();let o=r.querySelector('.st-bk');if(!o){o=document.createElement('section');o.className='st-bk';o.setAttribute('aria-label','Kit de marca');r.appendChild(o);stBKWire(o)}o.style.top=(r.querySelector('.st-top').offsetHeight||48)+'px';stPopClose();stBKRender()}
+function stBKOpen(sec){stBKSec=sec||stBKSec||'all';const r=stRoot();let o=r.querySelector('.st-bk');if(!o){o=document.createElement('section');o.className='st-bk';o.setAttribute('aria-label','Marca');r.appendChild(o);stBKWire(o)}o.style.top=(r.querySelector('.st-top').offsetHeight||48)+'px';stPopClose();stBKRender()}
 function stBKClose(){const o=$('#studio .st-bk');if(o)o.remove();stBKFont=null;if(ST&&ST.tab==='brand')stPanelFill();if(!ST)stHomeList()}
 function stBKRender(){const o=$('#studio .st-bk');if(!o)return;const B=stBK(),K=stKit();const pal=K.pals.flatMap(p=>p.c);(Object.values(K.fonts).filter(Boolean)).forEach(stFont);
 o.innerHTML=`<div class="st-bkhead"><b>${sI('crown')}Kit de marca</b><span class="st-sp"></span><button class="st-tx" data-b="close">${sI('x')}<span>Fechar</span></button></div><div class="st-bkbody"><nav class="st-bknav"><div class="st-bkkit"><button class="st-bkcur" data-b="kits" aria-haspopup="true">${esc(K.n)}${sI('down')}</button><div class="st-bkkits" hidden>${B.kits.map(k=>`<button data-b="kit" data-v="${esc(k.id)}" class="${k.id===B.cur?'on':''}">${esc(k.n)}</button>`).join('')}<hr><button data-b="kitnew">${sI('plus')}Novo kit de marca</button><button data-b="wiz">${sI('magic')}Criar marca com ajuda</button></div></div>${ST_BKS.map(s=>s?`<button data-b="sec" data-v="${s[0]}" class="${stBKSec===s[0]?'on':''}">${s[1]}</button>`:'<hr>').join('')}</nav><div class="st-bkc">${stBKSecHTML(K)}</div></div><input type="file" class="st-bkfile" accept="image/*" multiple hidden>`;
@@ -5072,7 +5072,7 @@ r.addEventListener('dblclick',ev=>{if(!ST)return;const td=ev.target.closest('.st
 r.addEventListener('click',ev=>{if(!ST||!ST._td)return;const t=ST._td;ST._td=null;if(!t.was||Math.hypot(ev.clientX-t.x,ev.clientY-t.y)>6||ST.tcell)return;const td=ev.target.closest('.st-pg .se-table td');if(td&&td.closest('.se').dataset.id===t.id)stCellEdit(t.id,+td.dataset.r,+td.dataset.c)})}return r};
 const _pop5=stPop;stPop=function(anchor,html,cls){_pop5.apply(this,arguments);if(anchor&&anchor.closest&&anchor.closest('.st-tools')&&innerWidth>=760){const pop=$('#studio .st-pop'),r=$('#studio').getBoundingClientRect(),a=anchor.getBoundingClientRect();let y=a.top-r.top;if(y+pop.offsetHeight>r.height-8)y=Math.max(8,r.height-pop.offsetHeight-8);pop.style.left=(a.right-r.left+10)+'px';pop.style.top=y+'px'}};
 const _pfB5=stPanelFill;stPanelFill=function(){_pfB5.apply(this,arguments);if(ST&&ST.tab==='brand'){const K=stKit(),box=$('#stBIcons');if(box&&K.icons.length)stIconsLoad().then(()=>{box.innerHTML=K.icons.filter(n=>stIcons.i[n]).map(n=>`<button data-a="bicon" data-v="${esc(n)}" title="${esc(n)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${stSvgSafe(stIcons.i[n])}</svg></button>`).join('')}).catch(()=>{})}};
-const _hl5=stHomeList;stHomeList=function(){_hl5.apply(this,arguments);const box=$('#studio .st-homev');if(box&&!box.querySelector('.st-hbrand')){const imp=box.querySelector('.st-himp');const html=`<button class="st-hbrand st-big" data-a="hbrand">${sI('crown')}Kit de marca</button>`;if(imp){const row=document.createElement('div');row.className='st-hrow';imp.replaceWith(row);row.append(imp);row.insertAdjacentHTML('beforeend',html)}else{const h1=box.querySelector('h1');if(h1)h1.insertAdjacentHTML('afterend',html)}}};
+const _hl5=stHomeList;stHomeList=function(){_hl5.apply(this,arguments);const box=$('#studio .st-homev');if(box&&!box.querySelector('.st-hbrand')){const imp=box.querySelector('.st-himp');const html=`<button class="st-hbrand st-big" data-a="hbrand">${sI('crown')}Marca</button>`;if(imp){const row=document.createElement('div');row.className='st-hrow';imp.replaceWith(row);row.append(imp);row.insertAdjacentHTML('beforeend',html)}else{const h1=box.querySelector('h1');if(h1)h1.insertAdjacentHTML('afterend',html)}}};
 const _ha5=stHomeAct;stHomeAct=function(a,v,b,ev){if(a==='hbrand')return stBKOpen('all');if(a==='dmenu'){_ha5.apply(this,arguments);const K=stKit(),on=K.tpls.includes(v);const l=$('#studio .st-pop .st-list');if(l)l.insertAdjacentHTML('beforeend',`${stB('dact','crown',on?'Tirar dos modelos da marca':'Marcar como modelo da marca',null,(on?'untpl:':'tpl:')+v)}<span>${on?'Tirar dos modelos da marca':'Modelo da marca'}</span>`);return}if(a==='dact'){const [k,id]=String(v).split(':');if(k==='tpl'||k==='untpl'){stPopClose();stKitEdit(K=>{K.tpls=K.tpls.filter(x=>x!==id);if(k==='tpl')K.tpls.push(id)});toast(k==='tpl'?'Agora é um modelo da marca':'Tirado dos modelos da marca');return}}return _ha5.apply(this,arguments)};
 const _bs5=backStep;backStep=function(){const o=$('#studio .st-bk');if(o&&!$('#studio').hidden){if(modBox.innerHTML.trim()){closeModal();return true}stBKClose();return true}if(ST&&ST.tcell){stCellEnd();return true}return _bs5.apply(this,arguments)};
 addEventListener('keydown',e=>{if(!$('#studio .st-bk'))return;const t=e.target;if(t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;if(e.key==='Escape'){stBKClose();e.preventDefault()}e.stopPropagation()},true);
@@ -6521,7 +6521,7 @@ api.mount=async (root,callbacks)=>{
  root.prepend(host);
  const back=amostra?'':nav('back','back','Voltar','n80-back');
  const actions=amostra?'':nav('create','add','Criar design','n80-primary');
- host.innerHTML='<div class="n80-mobile">'+nav('menu','menu','Menu')+brand+(amostra?nav('start','home','Início'):nav('create','add','Criar'))+'</div><div class="n80-curtain" hidden></div><aside class="n80-sidebar">'+brand+actions+'<nav aria-label="Estúdio">'+nav('start','home','Início')+nav('all','grid','Modelos')+(amostra?'':nav('mine','folder','Seus designs'))+nav('saved','heart','Favoritos')+'</nav>'+(amostra?'<small>Amostra local<br>Edite e baixe uma cópia em JSON.</small>':'<nav aria-label="Ferramentas"><small>Ferramentas</small>'+nav('brand','brand','Kit de marca')+nav('import','up','Importar')+'</nav>')+back+'</aside><div class="n80-content"><div class="n80-inner"><div class="n80-head"><h1></h1><label class="n80-search">'+glyph('search')+'<input type="search" autocomplete="off" placeholder="Buscar modelos" aria-label="Buscar modelos"></label></div><div class="n80-quick">'+(amostra?'':formatsHTML())+'</div><div class="n80-filters"></div><div class="n80-list" aria-live="polite">Carregando os modelos…</div></div></div>';
+ host.innerHTML='<div class="n80-mobile">'+nav('menu','menu','Menu')+brand+(amostra?nav('start','home','Início'):nav('create','add','Criar'))+'</div><div class="n80-curtain" hidden></div><aside class="n80-sidebar">'+brand+actions+'<nav aria-label="Estúdio">'+nav('start','home','Início')+nav('all','grid','Modelos')+(amostra?'':nav('mine','folder','Seus designs'))+nav('saved','heart','Favoritos')+'</nav>'+(amostra?'<small>Amostra local<br>Edite e baixe uma cópia em JSON.</small>':'<nav aria-label="Ferramentas"><small>Ferramentas</small>'+nav('brand','brand','Marca')+nav('import','up','Importar')+'</nav>')+back+'</aside><div class="n80-content"><div class="n80-inner"><div class="n80-head"><h1></h1><label class="n80-search">'+glyph('search')+'<input type="search" autocomplete="off" placeholder="Buscar modelos" aria-label="Buscar modelos"></label></div><div class="n80-quick">'+(amostra?'':formatsHTML())+'</div><div class="n80-filters"></div><div class="n80-list" aria-live="polite">Carregando os modelos…</div></div></div>';
  const one=s=>el(s,host),list=one('.n80-list'),q=one('.n80-search input'),filters=one('.n80-filters'),content=one('.n80-content'),side=one('aside');
  el('[data-nav80=menu]',host).setAttribute('aria-expanded','false');
  if(original){one('.n80-inner').appendChild(original);original.hidden=true}
@@ -6798,7 +6798,479 @@ C.use('dictation').then(d=>{if(!d)return;dict=d;$('#micBtn').hidden=false;$('#ai
 d.onState(({state})=>{const on=state==='listening';$('#micBtn').classList.toggle('listening',on&&dictTarget!=='ai'&&dictTarget!=='cap');$('#capMic')?.classList.toggle('listening',on&&dictTarget==='cap');$('#aiMic').classList.toggle('listening',on&&dictTarget==='ai')})}).catch(()=>{});
 C.use('desktop').then(async x=>{dk=x;appIcon();if(!x?.install)return;const st=await x.install.state();const b=$('#installBtn');if(st==='available'){b.hidden=false;b.onclick=()=>x.install.request()}else if(st==='installed'&&x.install.open){b.hidden=false;b.textContent='Abrir app';b.onclick=()=>x.install.open()}}).catch(()=>{});
 }
+/* Área "Marca" do Estúdio, feita para o Incursion.
+   Entra depois do Estúdio e troca só as telas do kit de marca; os dados (noden-brands) e o resto do Estúdio continuam os mesmos. */
+{
+const $$ = (q, r) => [...(r || document).querySelectorAll(q)]
+const raiz = () => $('#studio .st-bk')
+Object.assign(SI, { mkCheck: 'M5 12.5l4.5 4.5L19 7.5', mkEsq: 'M15 5l-7 7 7 7', mkDir: 'M9 5l7 7-7 7', mkBaixo: 'M6 9l6 6 6-6', mkBaixar: 'M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14', mkVoz: 'M4 5h16v11H9l-5 4z' })
+
+/* ---------- a marca em cores e letras, pronta para montar um design ---------- */
+const rgb = c => { const h = stCol(c, '#888888').slice(1); const x = h.length < 6 ? h.split('').map(a => a + a).join('') : h; return [0, 2, 4].map(i => parseInt(x.substr(i, 2), 16)) }
+const mist = (a, b, k) => { const x = rgb(a), y = rgb(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * k).toString(16).padStart(2, '0')).join('') }
+const lin = c => { const [r, g, b] = rgb(c).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4 }); return .2126 * r + .7152 * g + .0722 * b }
+const contraste = (a, b) => { const x = lin(a), y = lin(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05) }
+const sobre = c => contraste(c, '#ffffff') >= contraste(c, '#111111') ? '#ffffff' : '#111111'
+const cores = K => K.pals.flatMap(p => p.c)
+const fonte = (K, k) => stFontName(K.fonts[k] || (k === 'sh' ? K.fonts.h : '') || 'Inter')
+function tema(K, escuro) {
+  const p = stPalOrder(cores(K)) || ['#ffffff', '#17171a', '#17171a', '#8a8a92', '#e8e8ec']
+  let [claro, esc_, ac] = p
+  if (cores(K).length === 1) { claro = '#ffffff'; esc_ = '#17171a'; ac = cores(K)[0] }
+  if (contraste(claro, esc_) < 4.5) { if (lin(claro) > .4) esc_ = '#17171a'; else claro = '#ffffff' } // sem um claro e um escuro de verdade, o texto não apareceria
+  const bg = escuro ? esc_ : claro, fg = escuro ? claro : esc_
+  // o destaque é a cor mais viva; se ela some neste fundo, entra outra cor da marca que apareça
+  if (contraste(ac, bg) < 2.2) ac = cores(K).map(c => stCol(c)).filter(c => c !== claro && c !== esc_ && contraste(c, bg) >= 2.2).sort((a, b) => contraste(b, bg) - contraste(a, bg))[0] || ac
+  return { bg, fg, ac, mu: mist(fg, bg, .35), hf: fonte(K, 'h'), bf: fonte(K, 'b') }
+}
+// fundo em que a cor de destaque aparece melhor
+const melhor = K => contraste(tema(K, true).ac, tema(K, true).bg) > contraste(tema(K, false).ac, tema(K, false).bg)
+const outro = K => { const e = !melhor(K), t = tema(K, e); return contraste(t.ac, t.bg) >= 2.6 ? e : melhor(K) }
+const apelido = n => '@' + (norm(n).replace(/[^a-z0-9]+/g, '') || 'suamarca')
+
+/* ---------- designs prontos com a marca (são designs de verdade: abrem no Estúdio) ---------- */
+const TX = (txt, x, y, w, s, o) => ({ t: 'text', txt, x, y, w, h: s * 1.3, s, lh: 1.15, al: 'left', wt: 700, ...o })
+const RC = (x, y, w, h, fill, o) => ({ t: 'shape', k: 'rect', x, y, w, h, fill, sw: 0, ...o })
+const cabe = (txt, w, s, k = .56) => { const m = Math.max(...String(txt).split('\n').map(l => l.length)); return Math.min(s, w * .96 / (m * k)) }
+// no fundo escuro entra a versão feita para ele, se houver
+const logoPara = (K, fundo) => { const e = sobre(fundo) === '#ffffff'; return (e ? K.logos.find(l => l.esc) : K.logos.find(l => !l.esc)) || K.logos[0] }
+function logoEl(K, x, y, w, h, fundo) {
+  const l = logoPara(K, fundo); if (!l || !l.src) return null
+  const k = Math.min(w / (l.w || 1), h / (l.h || 1)), lw = (l.w || 1) * k, lh = (l.h || 1) * k
+  return { t: 'img', src: l.src, ar: (l.w || 1) / (l.h || 1), x: x + (w - lw) / 2, y: y + (h - lh) / 2, w: lw, h: lh, mask: 'none' }
+}
+const PRONTOS = [
+  ['folha', 'Folha da marca', 'slide', 1920, 1080, K => {
+    const T = tema(K, false), cs = cores(K).slice(0, 6), n = Math.max(1, cs.length), W = 1920, s = cabe(K.n, 1000, 150), e = [RC(0, 0, W, 1080, T.bg)]
+    e.push(TX(K.n, 110, 110, 1050, s, { f: T.hf, c: T.fg, lh: 1.05 }), TX((K.voice.desc || K.slogan || (K.seg && frase(K)) || 'Cores, letras e jeito da marca').split(/(?<=[.!?])\s|\n/)[0].slice(0, 110), 114, 110 + s * 1.35, 980, 38, { f: T.bf, c: T.mu, wt: 400, lh: 1.4 }))
+    e.push(RC(1290, 110, 520, 400, T.fg, { rad: 28 })); const L = logoEl(K, 1350, 160, 400, 300, T.fg); e.push(L || TX(iniciais(K.n), 1290, 210, 520, 180, { f: T.hf, c: T.bg, al: 'center', lh: 1 }))
+    const vao = 24, lw = (1700 - vao * (n - 1)) / n
+    cs.forEach((c, i) => { const x = 110 + i * (lw + vao); e.push(RC(x, 560, lw, 200, c, { rad: 24, ...(contraste(c, T.bg) < 1.2 ? { stroke: mist(T.fg, T.bg, .8), sw: 2 } : {}) }), TX(c.toUpperCase(), x + 24, 700, lw - 30, 26, { f: T.bf, c: sobre(c), wt: 600 })) })
+    e.push(TX('Aa', 110, 820, 240, 170, { f: T.hf, c: T.ac, lh: 1 }), TX(T.hf, 350, 850, 700, 46, { f: T.hf, c: T.fg }), TX('Títulos', 350, 920, 600, 28, { f: T.bf, c: T.mu, wt: 400 }), TX('Aa', 1010, 820, 240, 170, { f: T.bf, c: T.fg, wt: 400, lh: 1 }), TX(T.bf, 1250, 850, 600, 46, { f: T.bf, c: T.fg, wt: 600 }), TX('Textos', 1250, 920, 600, 28, { f: T.bf, c: T.mu, wt: 400 }))
+    return { T, e }
+  }],
+  ['post', 'Post', 'post', 1080, 1080, K => {
+    const T = tema(K, melhor(K)), s = cabe(K.n, 900, 170), L = logoEl(K, 90, 80, 230, 230, T.bg), e = [{ t: 'shape', k: 'circle', x: 560, y: -230, w: 820, h: 820, fill: T.ac, sw: 0 }]
+    e.push(L || TX(iniciais(K.n), 90, 90, 400, 90, { f: T.hf, c: T.fg }), TX(K.n, 90, 640, 900, s, { f: T.hf, c: T.fg, lh: 1.05 }), TX(frase(K), 90, 640 + s * 1.3, 860, 42, { f: T.bf, c: T.mu, wt: 400, lh: 1.35 }), TX(apelido(K.n), 90, 950, 800, 34, { f: T.bf, c: T.ac, wt: 600 }))
+    return { T, e }
+  }],
+  ['story', 'Story', 'story', 1080, 1920, K => {
+    const T = tema(K, outro(K)), s = cabe(K.n, 900, 180), F = K.logos.length ? T.fg : T.ac, e = [RC(0, 0, 1080, 1000, F)]
+    const L = logoEl(K, 190, 200, 700, 600, F); e.push(L || TX(iniciais(K.n), 0, 330, 1080, 380, { f: T.hf, c: sobre(T.ac), al: 'center', lh: 1 }))
+    e.push(TX(K.n, 90, 1120, 900, s, { f: T.hf, c: T.fg, lh: 1.05 }), TX(frase(K), 90, 1120 + s * 1.35, 880, 50, { f: T.bf, c: T.mu, wt: 400, lh: 1.4 }), RC(90, 1660, 460, 120, T.fg, { rad: 60 }), TX('Saiba mais', 90, 1693, 460, 44, { f: T.bf, c: T.bg, al: 'center', wt: 600 }))
+    return { T, e }
+  }],
+  ['cartao', 'Cartão de visita', 'custom', 1050, 600, K => {
+    const T = tema(K, melhor(K)), L = logoEl(K, 70, 60, 220, 220, T.bg), s = cabe(K.n, 560, 70)
+    return { T, e: [RC(0, 0, 18, 600, T.ac), L || TX(iniciais(K.n), 70, 70, 300, 110, { f: T.hf, c: T.ac, lh: 1 }), TX(K.n, 70, 330, 700, s, { f: T.hf, c: T.fg }), TX('Seu nome', 70, 430, 500, 32, { f: T.bf, c: T.fg, wt: 600 }), TX('(00) 00000-0000\n' + apelido(K.n), 70, 475, 700, 26, { f: T.bf, c: T.mu, wt: 400, lh: 1.5 })] }
+  }],
+  ['banner', 'Banner', 'banner', 1500, 500, K => {
+    const T = tema(K, outro(K)), F = K.logos.length ? T.fg : T.ac, s = cabe(K.n, 850, 120), L = logoEl(K, 1080, 70, 360, 360, F)
+    return { T, e: [{ t: 'shape', k: 'circle', x: 960, y: -110, w: 720, h: 720, fill: F, sw: 0 }, ...(L ? [L] : []), TX(K.n, 90, 150, 880, s, { f: T.hf, c: T.fg }), TX(frase(K), 92, 150 + s * 1.35, 820, 34, { f: T.bf, c: T.mu, wt: 400, lh: 1.4 })] }
+  }],
+]
+function iniciais(n) { return ((n || '').match(/\p{L}+/gu) || ['M']).slice(0, 2).map(w => w[0]).join('').toUpperCase() || 'M' }
+function frase(K) { return K.slogan || (K.guide.match(/Frases?: ([^\n·]+)/) || [])[1] || (K.seg ? K.seg[0].toUpperCase() + K.seg.slice(1) : 'Escreva aqui a frase da sua marca') }
+function pagina(K, i) { const [, , , w, h, f] = PRONTOS[i], { T, e } = f(K); return { pg: { id: uid(), bg: { c: T.bg }, els: e.map(x => ({ o: 1, r: 0, ...x, id: uid() })) }, d: { w, h } } }
+function abrirPronto(i) {
+  const K = stKit(), [, n, fmt, w, h] = PRONTOS[i], { pg } = pagina(K, i); if (ST) stSave()
+  const p = newPage({ title: n + ' ' + K.n, kind: 'design', icon: 'i:palette' }); p.design = { v: 1, fmt, w, h, pages: [pg], ts: Date.now() }
+  touch(p); renderTree(); stBKClose(); go(p.id)
+}
+// miniaturas: ocupam a largura do lugar onde estão
+let minis = []
+const mini = (K, i, cls) => { minis.push([K, i]); const [, , , w, h] = PRONTOS[i]; return `<span class="mk-mini ${cls || ''}" data-mini="${minis.length - 1}" style="aspect-ratio:${w}/${h}"></span>` }
+function pintarMinis() { $$('[data-mini]', raiz()).forEach(e => { const m = minis[+e.dataset.mini]; if (!m || !e.clientWidth || e._w === e.clientWidth) return; e._w = e.clientWidth; const { pg, d } = pagina(m[0], m[1]);['h', 'sh', 'b'].forEach(k => stFont(fonte(m[0], k))); e.innerHTML = stThumbHTML(pg, d, e.clientWidth) }) }
+
+/* ---------- telas ---------- */
+const SECOES = [['all', 'Visão geral'], ['logos', 'Logotipos'], ['colors', 'Cores'], ['fonts', 'Letras'], ['voice', 'Voz e regras'], ['photos', 'Fotos'], ['els', 'Elementos e ícones'], ['tpls', 'Modelos']]
+const VAZIA = K => !K.logos.length && !cores(K).length && !K.fonts.h && !K.voice.desc
+let sel = null // cor aberta para mudar: [paleta, cor]
+let mago = null // criador de marca aberto
+const b = (a, v, txt, cls, extra) => `<button type="button" data-b="${a}"${v == null ? '' : ` data-v="${esc(String(v))}"`} class="${cls || 'mk-b'}"${extra || ''}>${txt}</button>`
+const titulo = (t, d, acoes) => `<header class="mk-tit"><div><h2>${t}</h2>${d ? `<p>${d}</p>` : ''}</div>${acoes ? `<div class="mk-acoes">${acoes}</div>` : ''}</header>`
+function resumo(K, k) {
+  const c = cores(K), n = x => x ? `<small>${x}</small>` : '<small class="falta">Falta</small>'
+  if (k === 'logos') return n(K.logos.length); if (k === 'colors') return c.length ? `<span class="mk-pts">${c.slice(0, 5).map(x => `<i style="background:${stCol(x)}"></i>`).join('')}</span>` : n(0)
+  if (k === 'fonts') return K.fonts.h ? `<small style="font:600 15px '${fonte(K, 'h')}'">Aa</small>` : n(0); if (k === 'voice') return K.voice.desc || K.voice.tone.length ? '' : n(0)
+  if (k === 'photos') return K.photos.length ? n(K.photos.length) : ''; if (k === 'els') { const x = K.els.length + K.icons.length; return x ? n(x) : '' }
+  if (k === 'tpls') { const x = K.tpls.filter(id => P(id) && !P(id).trash).length; return x ? n(x) : '' } return ''
+}
+stBKOpen = function (s) {
+  s = ({ guide: 'voice', icons: 'els' })[s] || s || stBKSec || 'all'; stBKSec = s; sel = null; mago = null
+  const r = stRoot(); let o = raiz()
+  if (!o) { o = document.createElement('section'); o.className = 'st-bk mk'; o.setAttribute('aria-label', 'Marca'); r.appendChild(o); stBKWire(o); if (typeof ResizeObserver !== 'undefined') { o._ro = new ResizeObserver(() => pintarMinis()); o._ro.observe(o) } }
+  o.style.top = '0'; stPopClose(); stBKRender()
+}
+stBKRender = function () {
+  const o = raiz(); if (!o) return
+  const B = stBK(), K = stKit(), rola = o.querySelector('.mk-main'), y = rola && o._sec === stBKSec && !mago ? rola.scrollTop : 0; minis = []
+  Object.values(K.fonts).filter(Boolean).forEach(stFont)
+  o.innerHTML = mago ? magoHTML() : `<header class="mk-top">${b('close', null, sI('mkEsq') + '<span>Estúdio</span>', 'mk-volta', ' aria-label="Voltar para o Estúdio"')}
+    <div class="mk-qual"><button type="button" class="mk-nome" data-b="kits" aria-haspopup="true" aria-expanded="false"><span>${esc(K.n)}</span>${sI('mkBaixo')}</button><div class="mk-menu" hidden>
+      ${B.kits.map(k => b('kit', k.id, `<span class="mk-pts">${cores(k).slice(0, 4).map(x => `<i style="background:${stCol(x)}"></i>`).join('') || '<i class="oco"></i>'}</span><span class="n">${esc(k.n)}</span>${k.id === B.cur ? sI('mkCheck') : ''}`, k.id === B.cur ? 'on' : '')).join('')}
+      <hr>${b('wizn', null, sI('plus') + 'Nova marca', '')}<hr>${b('kitren', null, sI('pen') + 'Mudar o nome', '')}${b('kitdup', null, sI('dup') + 'Duplicar', '')}${b('kitdel', null, sI('trash') + 'Excluir', '')}</div></div>
+    <span class="sp"></span>${VAZIA(K) ? '' : `<div class="mk-qual fim"><button type="button" class="mk-pri" data-b="usar" aria-haspopup="true">Usar a marca${sI('mkBaixo')}</button><div class="mk-menu" hidden>${ST ? b('aplicar', 'all', sI('paint') + 'Aplicar no design aberto', '') + b('aplicar', 'pg', sI('pages') + 'Só na página aberta', '') + '<hr>' : ''}<small>Criar um design novo</small>${PRONTOS.map((p, i) => b('pronto', i, p[1] + `<em>${p[3]} × ${p[4]}</em>`, '')).join('')}</div></div>`}</header>
+    <div class="mk-corpo"><nav class="mk-nav" aria-label="Partes da marca">${SECOES.map(([k, n]) => b('sec', k, `<span>${n}</span>${resumo(K, k)}`, stBKSec === k ? 'on' : '', stBKSec === k ? ' aria-current="page"' : '')).join('')}</nav><main class="mk-main"><div class="mk-pag mk-${stBKSec}">${(TELAS[stBKSec] || TELAS.all)(K)}</div></main></div><input type="file" class="st-bkfile" accept="image/*" multiple hidden>`
+  o._sec = stBKSec; const m = o.querySelector('.mk-main'); if (m && y) m.scrollTop = y
+  const at = o.querySelector('.mk-nav .on'), nv = o.querySelector('.mk-nav'); if (at && nv.scrollWidth > nv.clientWidth) nv.scrollLeft = at.offsetLeft - 60
+  pintarMinis(); if (stBKSec === 'els' && !mago) stBKIcons('')
+  if (mago && mago.passo === 3) { const m = mago; letrasProntas().then(() => { const x = o.querySelector('.mk-logos3'); if (mago === m && x) $$('button', x).forEach((bt, i) => { bt.innerHTML = stThumbHTML(logosMago()[i], { w: 1000, h: 1000 }, 150) }) }) }
+}
+const comoFica = (K, l) => `<aside class="mk-fica"><h3>Como fica</h3>${l.map(i => mini(K, i)).join('')}</aside>`
+const EXEMPLO = { n: 'Café da Praça', logos: [], pals: [{ n: '', c: ['#f4ead9', '#2a1c14', '#c8553d', '#e0b089', '#7a8b5c'] }], fonts: { h: 'Fraunces', sh: 'Fraunces', b: 'Work Sans' }, voice: { desc: 'Conversa de balcão: simples, calorosa e sem pressa.', tone: [], use: '', avoid: '' }, guide: '', slogan: 'Passado na hora, servido com calma.', photos: [], els: [], icons: [], tpls: [] }
+const TELAS = {
+  all(K) {
+    if (VAZIA(K)) return `<div class="mk-vazio"><div><h2>Crie a sua marca</h2><p>Diga o nome, escolha um estilo e pronto: cores, letras e logo combinando, já aplicados em post, story e cartão.</p><div class="mk-acoes">${b('wiz', null, 'Criar minha marca', 'mk-pri g')}${b('sec', 'colors', 'Montar parte por parte', 'mk-b g')}</div></div><div class="mk-demo">${mini(EXEMPLO, 0, 'a')}${mini(EXEMPLO, 1, 'b')}${mini(EXEMPLO, 2, 'c')}${mini(EXEMPLO, 3, 'd')}</div></div>`
+    const T = tema(K, false), E = tema(K, true), c = cores(K), L = K.logos[0], falta = [[!K.logos.length, 'logos', 'um logotipo'], [!c.length, 'colors', 'as cores'], [!K.fonts.h, 'fonts', 'as letras'], [!K.voice.desc && !K.voice.tone.length, 'voice', 'o jeito de falar']].filter(x => x[0])
+    const marca = (t, f) => L ? `<img src="${stSrc(logoPara(K, t.bg).src)}" alt="Logotipo de ${esc(K.n)}">` : `<b style="font-family:'${t.hf}';color:${f}">${esc(K.n)}</b>`
+    return `${falta.length ? `<p class="mk-falta">Para a marca ficar completa, falta ${falta.map(x => b('sec', x[1], x[2], 'mk-l')).join(falta.length === 2 ? ' e ' : ', ').replace(/, (?=[^,]*$)/, ' e ')}.</p>` : ''}
+    <div class="mk-prancha"><button type="button" data-b="sec" data-v="logos" class="p-logo" style="background:${T.bg}" aria-label="Ver logotipos">${marca(T, T.fg)}</button><button type="button" data-b="sec" data-v="logos" class="p-logo2" style="background:${E.bg}" aria-label="Logotipo no fundo escuro">${marca(E, E.fg)}</button>
+    <button type="button" data-b="sec" data-v="colors" class="p-cores" aria-label="Mudar as cores">${c.length ? c.slice(0, 8).map((x, i) => `<span style="background:${stCol(x)};color:${sobre(x)};flex:${i ? 1 : 1.6}"><em>${esc(x.toUpperCase())}</em></span>`).join('') : '<span class="oco">Escolher as cores</span>'}</button>
+    <button type="button" data-b="sec" data-v="fonts" class="p-letra" aria-label="Mudar as letras"><i style="font-family:'${T.hf}'">Aa</i><span><b style="font-family:'${T.hf}'">${esc(T.hf)}</b><small style="font-family:'${T.bf}'">${esc(T.bf)} nos textos. O café fresco já saiu: 1234567890</small></span></button>
+    <button type="button" data-b="sec" data-v="voice" class="p-voz" aria-label="Mudar a voz da marca">${K.voice.desc ? `<q>${esc(K.voice.desc)}</q>` : '<q class="oco">Como a sua marca fala?</q>'}${K.voice.tone.length ? `<small>${K.voice.tone.map(esc).join(', ')}</small>` : ''}</button></div>
+    ${titulo('Prontos com a sua marca', 'Clique para abrir no Estúdio e trocar o que quiser.')}<div class="mk-prontos">${PRONTOS.map((p, i) => `<button type="button" data-b="pronto" data-v="${i}" class="r${i}">${mini(K, i)}<span>${p[1]}</span></button>`).join('')}</div>`
+  },
+  logos(K) {
+    const L = K.logos[0], T = tema(K, false), E = tema(K, true)
+    return titulo('Logotipos', 'O primeiro é o principal: é ele que entra nos designs prontos.', L ? b('logomaker', null, sI('magic') + 'Criar um logo') + b('up', 'logos', sI('upl') + 'Enviar', 'mk-pri') : '')
+      + (L ? `<div class="mk-provas">${[[T.bg, 'No claro'], [E.bg, 'No escuro'], [T.ac, 'Na cor de destaque']].map(([c, n]) => `<figure><span style="background:${c}"><img src="${stSrc(logoPara(K, c).src)}" alt=""></span><figcaption>${n}</figcaption></figure>`).join('')}</div>
+      <div class="mk-grade g180">${K.logos.map((u, i) => `<div class="mk-peca"><span class="mk-logo"${u.esc ? ` style="background:${E.bg}"` : ''}><img src="${stSrc(u.src)}" alt="Logotipo ${i + 1}"></span><div>${i ? b('logo1', i, 'Tornar principal', 'mk-l') : '<small>Principal</small>'}<span class="sp"></span>${b('logobaixar', i, sI('mkBaixar'), 'mk-i', ` title="Baixar" aria-label="Baixar logotipo ${i + 1}"`)}${b('logodel', i, sI('trash'), 'mk-i', ` title="Apagar" aria-label="Apagar logotipo ${i + 1}"`)}</div><label class="mk-trava"><input type="checkbox" data-b2="logoesc" data-v="${i}"${u.esc ? ' checked' : ''}> Usar no fundo escuro</label></div>`).join('')}</div>` : solta('logos', dedo() ? 'Coloque o seu logo aqui' : 'Arraste o seu logo para cá', 'PNG com fundo transparente fica melhor.', b('logomaker', null, 'Não tenho, criar um')))
+  },
+  colors(K) {
+    const c = cores(K), T = tema(K, false), E = tema(K, true)
+    const nota = r => r >= 7 ? 'Lê muito bem' : r >= 4.5 ? 'Lê bem' : r >= 3 ? 'Só em letra grande' : 'Difícil de ler'
+    const ler = (f, t, n) => { const r = contraste(f, t); return `<li><span style="background:${f};color:${t}">Aa</span><div><b>${n}</b><small class="${r < 3 ? 'ruim' : ''}">${nota(r)}</small></div></li>` }
+    return titulo('Cores', 'Clique numa cor para mudar.', b('up', 'palphoto', sI('img') + 'Tirar de uma foto') + b('paladd', null, sI('plus') + 'Nova paleta'))
+      + `<div class="mk-dois"><div>${K.pals.map((p, pi) => `<section class="mk-pal"><div class="mk-paln"><input value="${esc(p.n)}" data-b2="paln" data-v="${pi}" aria-label="Nome da paleta" maxlength="40">${K.pals.length > 1 ? b('paldel', pi, sI('trash'), 'mk-i', ' title="Apagar paleta" aria-label="Apagar paleta"') : ''}</div>
+      <div class="mk-cores">${p.c.map((x, ci) => `<button type="button" data-b="corsel" data-v="${pi}.${ci}" class="${sel && sel[0] === pi && sel[1] === ci ? 'on' : ''}" aria-label="Mudar a cor ${esc(x)}"><i style="background:${stCol(x)}"></i><small>${esc(x.toUpperCase())}</small></button>`).join('')}<label class="mk-mais"><i>${sI('plus')}</i><small>Pôr cor</small><input type="color" value="#c8553d" data-b2="coladd" data-v="${pi}" aria-label="Pôr uma cor"></label></div>${sel && sel[0] === pi && p.c[sel[1]] ? editorCor(p.c[sel[1]], pi, sel[1], p.c.length) : ''}</section>`).join('')}
+      ${c.length > 1 ? `<h3>Dá para ler?</h3><ul class="mk-ler">${ler(T.bg, T.fg, 'Texto no fundo claro')}${ler(E.bg, E.fg, 'Texto no fundo escuro')}${ler(T.bg, T.ac, 'Destaque no claro')}${ler(E.bg, E.ac, 'Destaque no escuro')}</ul>` : ''}
+      <h3>Paletas prontas</h3><div class="mk-prontas">${ST_PALS.map(([n, p], i) => { const on = K.pals[0] && p.join() === K.pals[0].c.join(); return `<button type="button" data-b="paltroca" data-v="${i}" class="${on ? 'on' : ''}" aria-pressed="${on}"><span>${p.map(x => `<i style="background:${x}"></i>`).join('')}</span><small>${esc(n)}</small></button>` }).join('')}</div></div>${comoFica(K, [1, 3])}</div>`
+  },
+  fonts(K) {
+    const nome = esc(K.n === 'Minha marca' ? 'Título da sua marca' : K.n)
+    return titulo('Letras', 'Uma para chamar atenção, outra para ler com calma.') + `<div class="mk-dois"><div><div class="mk-letras">${[['h', 'Título', nome, 40, 700], ['sh', 'Subtítulo', 'Uma linha para apoiar o título', 24, 600], ['b', 'Texto', 'O texto do dia a dia, para ler com calma e sem cansar a vista.', 17, 400]].map(([k, n, ex, s, w]) => `<div class="${stBKFont === k ? 'on' : ''}"><small>${n}</small><p style="font:${w} ${s}px/1.25 '${fonte(K, k)}'">${ex}</p>${b('fontpick', k, esc(fonte(K, k)) + sI('mkBaixo'), 'mk-b', ` aria-expanded="${stBKFont === k}"`)}${stBKFont === k ? `<div class="mk-lista"><input type="search" data-b2="fontq" placeholder="Buscar letra" aria-label="Buscar letra"><div>${ST_FCAT.map(([c, fs]) => `<section><h4>${c}</h4>${fs.map(f => { stFont(f); return `<button type="button" data-b="fontset" data-v="${k}|${esc(f)}" class="${fonte(K, k) === f ? 'on' : ''}" style="font-family:'${f}'">${esc(f)}</button>` }).join('')}</section>`).join('')}</div></div>` : ''}</div>`).join('')}</div>
+      <h3>Pares que combinam</h3><div class="mk-pares">${ST_FPAIRS.map(([x, y], i) => { stFont(x); stFont(y); const on = K.fonts.h === x && K.fonts.b === y; return `<button type="button" data-b="fpair" data-v="${i}" class="${on ? 'on' : ''}" aria-pressed="${on}"><b style="font-family:'${x}'">${nome}</b><span style="font-family:'${y}'">Uma frase de exemplo para ver o par junto.</span><small>${x} e ${y}</small></button>` }).join('')}</div></div>${comoFica(K, [1, 2])}</div>`
+  },
+  voice(K) {
+    const campo = (tipo, k, n, ex, v, l) => `<label class="mk-campo"><span>${n}</span>${l ? `<textarea rows="${l}" data-b2="${tipo}" data-v="${k}" maxlength="1500" placeholder="${ex}">${esc(v)}</textarea>` : `<input data-b2="${tipo}" data-v="${k}" value="${esc(v)}" maxlength="400" placeholder="${ex}">`}</label>`
+    return titulo('Voz e regras', 'A IA do Estúdio lê isto antes de escrever qualquer texto para você.', stAIReady() ? b('vozia', null, sI('magic') + 'Sugerir com a IA') : '') + `<div class="mk-form"><section><h3>Como a marca fala</h3>${campo('voice', 'desc', 'Em uma ou duas frases', 'Ex.: Falamos de igual para igual, com bom humor. Explicamos as coisas de um jeito simples.', K.voice.desc, 3)}
+      <div class="mk-campo"><span>Tom</span><div class="mk-tons">${ST_TONES.map(t => b('tone', t, t, K.voice.tone.includes(t) ? 'on' : '', ` aria-pressed="${K.voice.tone.includes(t)}"`)).join('')}</div></div>
+      <div class="mk-par">${campo('voice', 'use', 'Palavras que usamos', 'Ex.: você, bora, sem complicação', K.voice.use)}${campo('voice', 'avoid', 'Palavras que evitamos', 'Ex.: termos técnicos', K.voice.avoid)}</div></section>
+      <section><h3>Regras de uso</h3>${campo('guide', 'guide', 'Observações', 'Ex.: O logo sempre com espaço em volta.', K.guide, 3)}<div class="mk-par">${campo('guide', 'dos', 'Pode', 'Ex.: Fotos com luz natural', K.dos, 4)}${campo('guide', 'donts', 'Não pode', 'Ex.: Esticar o logo', K.donts, 4)}</div></section></div>`
+  },
+  photos(K) {
+    return titulo('Fotos', 'As que combinam com a marca, sempre à mão no Estúdio.', K.photos.length ? b('up', 'photos', sI('upl') + 'Enviar', 'mk-pri') : '') + (K.photos.length ? `<div class="mk-grade g180">${K.photos.map((u, i) => `<div class="mk-foto"><img src="${stSrc(u.src)}" alt="" loading="lazy">${b('phdel', i, sI('trash'), 'mk-i', ` title="Apagar" aria-label="Apagar foto ${i + 1}"`)}</div>`).join('')}</div>` : solta('photos', dedo() ? 'Coloque suas fotos aqui' : 'Arraste fotos para cá', 'Pode ser várias de uma vez.'))
+  },
+  els(K) {
+    return titulo('Elementos e ícones') + `<section class="mk-sec"><h3>Elementos</h3>${K.els.length ? `<div class="mk-grade g140">${K.els.map((x, i) => `<div class="mk-foto el" title="${esc(x.n)}">${stThumbHTML({ bg: { c: 'transparent' }, els: x.els }, { w: x.w, h: x.h }, Math.round(Math.min(108, 108 * x.w / Math.max(x.w, x.h))))}${b('eldel', i, sI('trash'), 'mk-i', ` title="Apagar" aria-label="Apagar ${esc(x.n)}"`)}</div>`).join('')}</div>` : '<p class="mk-dica">Num design, selecione o que quiser guardar, clique com o botão direito (ou segure o dedo) e escolha Salvar na marca.</p>'}</section>
+      <section class="mk-sec"><h3>Ícones da marca</h3><div class="mk-icones" id="stBKIcons"></div></section><section class="mk-sec"><h3>Pôr mais ícones</h3><input type="search" class="mk-busca" data-b2="iconq" placeholder="Buscar: carro, café, telefone" aria-label="Buscar ícones"><div class="mk-icones" id="stBKIconsAdd"><p class="mk-dica">Carregando ícones…</p></div></section>`
+  },
+  tpls(K) {
+    const ok = p => p && p.kind === 'design' && p.design && p.design.pages && !p.trash, T = K.tpls.map(id => P(id)).filter(ok), R = [...pages.values()].filter(p => ok(p) && !K.tpls.includes(p.id)).sort((x, y) => y.updated - x.updated).slice(0, 24)
+    const th = p => stThumbHTML(p.design.pages[0], p.design, Math.round(Math.min(148, 148 * p.design.w / p.design.h)))
+    return titulo('Modelos', 'Quem usa um modelo ganha uma cópia. O original fica guardado.') + (T.length ? `<div class="mk-grade g180">${T.map(p => `<div class="mk-peca"><button type="button" class="mk-tpl" data-b="tpluse" data-v="${esc(p.id)}" aria-label="Usar ${esc(tname(p))}">${th(p)}</button><div><b>${esc(tname(p))}</b><span class="sp"></span>${b('tpldel', p.id, sI('x'), 'mk-i', ' title="Tirar dos modelos" aria-label="Tirar dos modelos"')}</div><label class="mk-trava"><input type="checkbox" data-b2="tlock" data-v="${esc(p.id)}"${(K.tplLock || []).includes(p.id) ? ' checked' : ''}> Travar cores e letras</label></div>`).join('')}</div>` : '')
+      + (R.length ? `<section class="mk-sec"><h3>${T.length ? 'Pôr mais' : 'Escolha entre os seus designs'}</h3><div class="mk-grade g180">${R.map(p => `<div class="mk-peca"><button type="button" class="mk-tpl" data-b="tpladd" data-v="${esc(p.id)}" aria-label="Marcar ${esc(tname(p))} como modelo">${th(p)}</button><div><b>${esc(tname(p))}</b></div></div>`).join('')}</div></section>` : T.length ? '' : `<div class="mk-solta"><b>Você ainda não tem designs</b><p>Crie um a partir da Visão geral e volte aqui para guardar como modelo.</p>${b('sec', 'all', 'Ir para a Visão geral')}</div>`)
+  },
+}
+const dedo = () => matchMedia('(hover: none)').matches
+const solta = (k, t, d, mais) => `<div class="mk-solta" data-solta="${k}"><b>${t}</b><p>${d}</p><div class="mk-acoes">${b('up', k, 'Escolher arquivo', 'mk-pri')}${mais || ''}</div></div>`
+const editorCor = (c, p, i, n) => `<div class="mk-edcor"><label class="mk-roda" style="background:${stCol(c)}"><input type="color" value="${esc(stCol(c).slice(0, 7))}" data-b2="cor" aria-label="Escolher a cor"></label><label class="mk-hex">Código<input value="${esc(c.toUpperCase())}" data-b2="corhex" maxlength="7" spellcheck="false" aria-label="Código da cor"></label>${b('cormove', -1, sI('mkEsq'), 'mk-i', ` title="Para a esquerda" aria-label="Mover para a esquerda"${i ? '' : ' disabled'}`)}${b('cormove', 1, sI('mkDir'), 'mk-i', ` title="Para a direita" aria-label="Mover para a direita"${i < n - 1 ? '' : ' disabled'}`)}<span class="sp"></span>${b('cortira', null, sI('trash') + 'Tirar')}${b('corok', null, 'Pronto', 'mk-pri')}</div>`
+
+/* ---------- ícones ---------- */
+const PT = {}; for (const [pt, en] of Object.entries(ST_PT)) for (const t of en.split(' ')) if (!PT[t] || /[áéíóúâêôãõç]/.test(pt)) PT[t] = pt
+const nomeIc = n => { const p = PT[n] || PT[n.split('-')[0]] || ''; return p ? p[0].toUpperCase() + p.slice(1) : '' }
+stBKIcons = async function (q) {
+  try { await stIconsLoad() } catch (e) { return }
+  const K = stKit(), a = $('#stBKIcons'), add = $('#stBKIconsAdd'), ic = (n, ac, r) => `<button type="button" data-b="${ac}" data-v="${esc(n)}" title="${esc((nomeIc(n) + r).trim())}" aria-label="${esc((nomeIc(n) || n) + r)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${stSvgSafe(stIcons.i[n] || '')}</svg></button>`
+  if (a) a.innerHTML = K.icons.filter(n => stIcons.i[n]).map(n => ic(n, 'icondel', ' (tirar)')).join('') || '<p class="mk-dica">Nenhum ainda. Clique nos de baixo para pôr na marca.</p>'
+  if (add) add.innerHTML = stIconSearch(q || '').filter(n => !K.icons.includes(n)).slice(0, 120).map(n => ic(n, 'iconadd', '')).join('') || '<p class="mk-dica">Nenhum ícone com esse nome.</p>'
+}
+
+/* ---------- criar marca: nome, estilo, ajustes ---------- */
+function kitMago() { const m = mago; return { ...EXEMPLO, n: m.nome || 'Sua marca', seg: m.faz, slogan: m.frase, pals: [{ n: '', c: m.pal }], fonts: { h: m.h, sh: m.h, b: m.b }, voice: { desc: m.voz || '', tone: [], use: '', avoid: '' }, logos: [] } }
+stBrandWizard = function (soLogo) {
+  const K = stKit(), novo = mago && mago.novo; const p = stPalOrder(cores(K))
+  mago = { soLogo: !!soLogo, novo, passo: soLogo ? 3 : 1, nome: soLogo || VAZIA(K) ? (K.n === 'Minha marca' ? '' : K.n) : '', faz: K.seg || '', sty: -1, pal: soLogo && p ? [p[0], p[1], p[2], p[3], p[4]] : [...ST_PALS[4][1]], h: K.fonts.h || 'Space Grotesk', b: K.fonts.b || 'Inter', logo: 0, voz: '', tom: [], frase: '' }
+  if (!raiz()) { const g = mago; stBKOpen('all'); mago = g } stBKRender(); raiz().querySelector('[data-m="nome"]')?.focus()
+}
+const passosHTML = n => `<ol class="mk-passos">${['Nome', 'Estilo', 'Ajustes'].map((x, i) => `<li class="${i + 1 === n ? 'on' : i + 1 < n ? 'ok' : ''}"${i + 1 === n ? ' aria-current="step"' : ''}>${x}</li>`).join('')}</ol>`
+const medir = document.createElement('canvas').getContext('2d')
+function logosMago(escuro) {
+  const m = mago, T = tema(kitMago(), escuro), nome = m.nome || 'Sua marca', so = x => norm(x).replace(/\s+/g, ' ');[m.h, m.b].forEach(stFont)
+  return stLogoPages(nome, m.faz, [T.bg, T.fg, T.ac, T.mu], m.h, m.b).slice(0, 3).map(p => {
+    if (!m.faz) p.els = p.els.filter(e => e.t !== 'text' || [so(nome), so(iniciais(nome))].includes(so(e.txt))) // sem frase, sai o texto de exemplo
+    if (p.n === 'Palavra') { // o ponto fica logo depois da última letra
+      const t = p.els.find(e => e.t === 'text'), c = p.els.find(e => e.t === 'shape'); medir.font = `${t.wt || 700} ${t.s}px '${stFontName(t.f)}'`
+      const w = medir.measureText(t.txt).width, d = t.s * .17; c.w = c.h = d; c.x = t.x + t.w / 2 + w / 2 + t.s * .05; c.y = t.y + t.s * .83 - d
+    }
+    return p
+  })
+}
+// o ponto do logo depende da letra já ter chegado
+const letrasProntas = () => Promise.all([mago.h, mago.b].map(f => document.fonts.load(`700 40px '${f}'`).catch(() => 0)))
+function magoHTML() {
+  const m = mago, topo = `<header class="mk-top">${b('msair', null, sI('x') + '<span>Cancelar</span>', 'mk-volta')}${m.soLogo ? '<b class="mk-ttl">Criar um logo</b>' : passosHTML(m.passo)}<span class="sp"></span></header>`
+  const pe = (t, a) => `<footer class="mk-pe">${m.passo > 1 && !m.soLogo ? b('mvolta', null, 'Voltar', 'mk-b g') : '<span></span>'}${b(a, null, t, 'mk-pri g')}</footer>`
+  if (m.passo === 1) return topo + `<main class="mk-mago"><div class="mk-um"><h2>Como a sua marca se chama?</h2><input data-m="nome" maxlength="40" value="${esc(m.nome)}" placeholder="Café da Praça" aria-label="Nome da marca"><label>O que ela faz?<input data-m="faz" maxlength="60" value="${esc(m.faz)}" placeholder="Cafeteria de bairro"></label></div></main>` + pe('Continuar', 'mvai')
+  if (m.passo === 2) return topo + `<main class="mk-mago"><h2>Qual estilo é a cara dela?</h2><p>Dá para mudar cores e letras depois.</p><div class="mk-estilos">${ST_BSTY.map(([n, pi, [h, bb]], i) => { stFont(h); const c = ST_PALS[pi][1], K = { pals: [{ c }], fonts: { h, b: bb } }, T = tema(K, i % 2 === 1); return `<button type="button" data-b="msty" data-v="${i}" class="${m.sty === i ? 'on' : ''}" aria-pressed="${m.sty === i}"><span style="background:${T.bg}"><b style="font-family:'${h}';color:${T.fg}">${esc(m.nome)}</b><i style="background:${T.ac}"></i></span><small>${n}</small></button>` }).join('')}</div>${stAIReady() ? `<p class="mk-ia">${b('mia', null, sI('magic') + 'Pedir uma sugestão para a IA')}</p>` : ''}</main>` + pe('Continuar', 'mvai')
+  const L = logosMago(), K = kitMago()
+  return topo + `<main class="mk-mago aj"><div class="mk-ajuste">${m.soLogo ? `<label class="mk-campo"><span>Nome no logo</span><input data-m="nome" maxlength="40" value="${esc(m.nome)}"></label><label class="mk-campo"><span>Frase pequena</span><input data-m="faz" maxlength="60" value="${esc(m.faz)}"></label>` : ''}<h3>Cores</h3><div class="mk-prontas">${ST_PALS.map(([n, p], i) => `<button type="button" data-b="mpal" data-v="${i}" class="${p.join() === m.pal.join() ? 'on' : ''}" aria-label="${esc(n)}"><span>${p.map(x => `<i style="background:${x}"></i>`).join('')}</span><small>${esc(n)}</small></button>`).join('')}</div>
+    <h3>Letras</h3><div class="mk-parzinhos">${ST_FPAIRS.map(([x, y], i) => { stFont(x); return `<button type="button" data-b="mfon" data-v="${i}" class="${m.h === x && m.b === y ? 'on' : ''}"><b style="font-family:'${x}'">${esc((m.nome || 'Marca').slice(0, 14))}</b><small>${x}</small></button>` }).join('')}</div></div>
+    <div class="mk-ver"><h3>Escolha o logo</h3><div class="mk-logos3">${L.map((p, i) => `<button type="button" data-b="mlogo" data-v="${i}" class="${m.logo === i ? 'on' : ''}" aria-label="Logo ${esc(p.n)}" aria-pressed="${m.logo === i}" style="background:${tema(K, false).bg}">${stThumbHTML(p, { w: 1000, h: 1000 }, 150)}</button>`).join('')}</div>${m.voz ? `<p class="mk-dica">${esc(m.voz)}</p>` : ''}${m.soLogo ? '' : `<h3>Como fica</h3><div class="mk-verm">${mini(K, 1)}${mini(K, 3)}${mini(K, 4)}</div>`}</div></main>` + pe(m.soLogo ? 'Salvar logo' : 'Criar marca', 'mfim')
+}
+async function magoIA(bt) {
+  const m = mago; bt.disabled = true; bt.textContent = 'Pensando…'
+  try {
+    const fontes = ST_FCAT.flatMap(x => x[1]), r = await askJSON(`Você cria identidades visuais. Marca: "${m.nome}". ${m.faz ? 'O que faz: ' + m.faz + '. ' : ''}${m.sty >= 0 ? 'Estilo desejado: ' + ST_BSTY[m.sty][0] + '. ' : ''}Fontes possíveis (use exatamente um destes nomes): ${fontes.join(', ')}. Responda só com JSON: {"cores":["#hex claro para fundo","#hex escuro para texto","#hex de destaque","#hex de apoio","#hex extra"],"fonte_titulo":"","fonte_texto":"","voz":"duas frases sobre como a marca fala","tom":["até 3 entre: ${ST_TONES.join(', ')}"],"frase":"uma frase curta da marca em português do Brasil"}`)
+    if (mago !== m) return
+    const cs = (r.cores || []).filter(c => /^#[0-9a-f]{6}$/i.test(c)); if (cs.length >= 4) m.pal = cs.slice(0, 5)
+    if (fontes.includes(r.fonte_titulo)) m.h = r.fonte_titulo; if (fontes.includes(r.fonte_texto)) m.b = r.fonte_texto
+    m.voz = String(r.voz || '').slice(0, 600); m.tom = (r.tom || []).filter(t => ST_TONES.includes(t)).slice(0, 3); m.frase = String(r.frase || '').slice(0, 90); m.passo = 3; stBKRender()
+  } catch (e) { toast('A IA não respondeu. Escolha um estilo e siga.'); if (mago === m) stBKRender() }
+}
+// tira a sobra transparente em volta do logo
+function recorta(cv) {
+  const { width: w, height: h } = cv, d = cv.getContext('2d').getImageData(0, 0, w, h).data; let x0 = w, y0 = h, x1 = 0, y1 = 0
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y }
+  if (x1 <= x0 || y1 <= y0) return cv
+  const m = 12; x0 = Math.max(0, x0 - m); y0 = Math.max(0, y0 - m); x1 = Math.min(w, x1 + m); y1 = Math.min(h, y1 + m)
+  const c = document.createElement('canvas'); c.width = x1 - x0; c.height = y1 - y0; c.getContext('2d').drawImage(cv, -x0, -y0); return c
+}
+async function magoFim(bt) {
+  const m = mago; if (!m.nome) { toast('Escreva o nome da marca'); raiz().querySelector('[data-m="nome"]')?.focus(); return }
+  bt.disabled = true; bt.textContent = 'Salvando…'
+  await letrasProntas(); const pg = logosMago()[m.logo], ups = []
+  try {
+    for (const [p, esc] of [[pg, false], [logosMago(true)[m.logo], true]]) { // uma versão para fundo claro e outra para fundo escuro
+      const cv = recorta(await stRaster(p, { w: 1000, h: 1000 }, { transparent: true })), bl = await stCvBlob(cv, 'image/png'), up = await stStoreBlob(bl, cv.width, cv.height, cv)
+      if (up && up.src) ups.push({ ...up, ...(esc ? { esc } : {}) })
+    }
+  } catch (e) { toast('Não consegui gerar a imagem do logo. Ele fica em Elementos.') }
+  const B = stBK(); let K = B.kits.find(k => k.id === B.cur)
+  if (!m.soLogo && (m.novo || !VAZIA(K))) { K = stBKNew(m.nome); B.kits.push(K); B.cur = K.id }
+  if (!m.soLogo) { K.n = m.nome; K.seg = m.faz; K.slogan = m.frase; K.pals = [{ n: 'Cores principais', c: [...new Set(m.pal)] }]; K.fonts = { h: m.h, sh: m.h, b: m.b }; if (m.voz) K.voice = { desc: m.voz, tone: m.tom, use: '', avoid: '' } }
+  if (K.n === 'Minha marca') K.n = m.nome
+  K.logos.unshift(...ups)
+  const bb = stBox(pg.els); K.els.unshift({ id: uid(), n: 'Logo ' + m.nome, els: pg.els.map(e => ({ ...JSON.parse(JSON.stringify(e)), x: e.x - bb.x, y: e.y - bb.y })), w: bb.w, h: bb.h })
+  stBKSave(B); mago = null; stBKSec = m.soLogo ? 'logos' : 'all'; stBKRender(); if (ST && ST.tab === 'brand') stPanelFill()
+  toast(m.soLogo ? 'Logo salvo na marca' : 'Marca criada', 'Editar o logo', () => { const p = newPage({ title: 'Logo ' + m.nome, kind: 'design', icon: 'i:palette' }); p.design = { v: 1, fmt: 'logo', w: 1000, h: 1000, pages: [{ ...pg, id: uid(), bg: { c: '#ffffff' } }], ts: Date.now() }; touch(p); renderTree(); stBKClose(); go(p.id) })
+}
+
+/* ---------- cliques ---------- */
+const fecharMenus = m => $$('.mk-menu', raiz()).forEach(x => { if (x !== m) { x.hidden = true; x.previousElementSibling?.setAttribute('aria-expanded', 'false') } })
+const comVolta = (msg, antes) => toast(msg, 'Desfazer', () => { stBKSave(antes); if (raiz()) stBKRender() })
+const muda = fn => { stKitEdit(fn); stBKRender() }
+async function receber(files, T) {
+  const fs = [...files].filter(f => /^image\//.test(f.type)); if (!fs.length) { toast('Mande uma imagem'); return }
+  if (T === 'palphoto') { const c = await stPalFromImg(fs[0]); if (!c.length) { toast('Não consegui ler essa foto'); return } muda(K => { const e = K.pals.find(x => !x.c.length); if (e) e.c = c; else K.pals.push({ n: 'Cores da foto', c }) }); toast('Cores tiradas da foto'); return }
+  toast(fs.length > 1 ? `Enviando ${fs.length} imagens…` : 'Enviando…'); const ups = await stStoreImgs(fs); if (!ups.length) return
+  muda(K => { K[T] = T === 'logos' ? [...K[T], ...ups].slice(0, 40) : [...ups, ...K[T]].slice(0, 200) }); toast(ups.length > 1 ? 'Imagens na marca' : 'Imagem na marca')
+}
+stBKWire = function (o) {
+  let tq = null; const depois = (f, t) => { clearTimeout(tq); tq = setTimeout(f, t) }
+  o.addEventListener('click', async ev => {
+    const bt = ev.target.closest('[data-b]'); ev.stopPropagation(); if (!bt) { if (!ev.target.closest('.mk-menu')) fecharMenus(); return }
+    const a = bt.dataset.b, v = bt.dataset.v, m = mago
+    if (a === 'kits' || a === 'usar') { const x = bt.nextElementSibling; fecharMenus(x); x.hidden = !x.hidden; bt.setAttribute('aria-expanded', String(!x.hidden)); return }
+    fecharMenus()
+    switch (a) {
+      case 'close': return stBKClose()
+      case 'sec': stBKSec = v; stBKFont = null; sel = null; stBKRender(); return
+      case 'kit': { const B = stBK(); B.cur = v; stBKSave(B); sel = null; return stBKRender() }
+      case 'wiz': mago = null; return stBrandWizard()
+      case 'wizn': mago = { novo: true }; stBrandWizard(); mago.nome = ''; mago.faz = ''; stBKRender(); return o.querySelector('[data-m="nome"]').focus()
+      case 'logomaker': mago = null; return stBrandWizard(true)
+      case 'kitren': return stAsk('Nome da marca', stKit().n, n => { if (n && n.trim()) muda(K => { K.n = n.trim().slice(0, 60) }) })
+      case 'kitdup': { const B = stBK(), K = JSON.parse(JSON.stringify(stKit())); K.id = uid(); K.n += ' (cópia)'; B.kits.push(K); B.cur = K.id; stBKSave(B); toast('Marca duplicada'); return stBKRender() }
+      case 'kitdel': return stConfirm(`Excluir a marca “${stKit().n}”?`, 'Cores, letras, logos e o resto dela somem. Os seus designs não mudam.', 'Excluir', () => { const B = stBK(), antes = JSON.parse(JSON.stringify(B)); B.kits = B.kits.filter(k => k.id !== B.cur); if (!B.kits.length) B.kits.push(stBKNew('Minha marca')); B.cur = B.kits[0].id; stBKSave(B); stBKSec = 'all'; stBKRender(); comVolta('Marca excluída', antes) })
+      case 'pronto': return abrirPronto(+v)
+      case 'aplicar': stBKClose(); return stBrandApply(v === 'all')
+      case 'up': { const f = o.querySelector('.st-bkfile'); f.dataset.t = v; f.multiple = v !== 'palphoto'; f.click(); return }
+      case 'logo1': return muda(K => { K.logos.unshift(...K.logos.splice(+v, 1)) })
+      case 'logobaixar': { try { const r = await fetch(stSrc(stKit().logos[+v].src)), bl = await r.blob(); saveFile(`Logo ${stSafeName(stKit().n)}.${/jpe?g/.test(bl.type) ? 'jpg' : /webp/.test(bl.type) ? 'webp' : 'png'}`, bl) } catch (e) { toast('Não consegui baixar o logo') } return }
+      case 'logodel': case 'phdel': case 'eldel': { const antes = stBK(), k = { logodel: 'logos', phdel: 'photos', eldel: 'els' }[a]; const c = JSON.parse(JSON.stringify(antes)); muda(K => { K[k].splice(+v, 1) }); return comVolta({ logodel: 'Logo apagado', phdel: 'Foto apagada', eldel: 'Elemento apagado' }[a], c) }
+      case 'corsel': { const [p, c] = v.split('.').map(Number); sel = sel && sel[0] === p && sel[1] === c ? null : [p, c]; return stBKRender() }
+      case 'corok': sel = null; return stBKRender()
+      case 'cortira': { const s = sel; sel = null; return muda(K => { K.pals[s[0]].c.splice(s[1], 1) }) }
+      case 'cormove': { const d = +v, s = sel; sel = [s[0], s[1] + d]; return muda(K => { const l = K.pals[s[0]].c; l.splice(s[1] + d, 0, ...l.splice(s[1], 1)) }) }
+      case 'paladd': return muda(K => { K.pals.push({ n: 'Nova paleta', c: [] }) })
+      case 'paldel': { const c = JSON.parse(JSON.stringify(stBK())); sel = null; muda(K => { K.pals.splice(+v, 1) }); return comVolta('Paleta apagada', c) }
+      case 'paltroca': { const c = JSON.parse(JSON.stringify(stBK())), tinha = stKit().pals[0] && stKit().pals[0].c.length; sel = null; muda(K => { if (!K.pals.length) K.pals.push({ n: 'Cores principais', c: [] }); K.pals[0].c = [...ST_PALS[+v][1]] }); if (tinha) comVolta('Cores principais trocadas', c); return }
+      case 'fontpick': stBKFont = stBKFont === v ? null : v; stBKRender(); o.querySelector('.mk-lista .on')?.scrollIntoView({ block: 'nearest' }); return
+      case 'fontset': { const [k, f] = v.split('|'); stBKFont = null; return muda(K => { K.fonts[k] = f }) }
+      case 'fpair': { const [h, t] = ST_FPAIRS[+v]; stBKFont = null; return muda(K => { K.fonts = { h, sh: h, b: t } }) }
+      case 'tone': stKitEdit(K => { const i = K.voice.tone.indexOf(v); if (i >= 0) K.voice.tone.splice(i, 1); else K.voice.tone.push(v) }); bt.classList.toggle('on'); bt.setAttribute('aria-pressed', String(bt.classList.contains('on'))); return
+      case 'vozia': { bt.disabled = true; bt.textContent = 'Pensando…'; try { const K = stKit(), r = await _ask5(`Marca: "${K.n}". ${K.seg ? 'O que faz: ' + K.seg + '. ' : ''}${K.voice.tone.length ? 'Tom: ' + K.voice.tone.join(', ') + '. ' : ''}Defina a voz da marca em português do Brasil. Responda só com JSON: {"voz":"duas frases sobre como a marca fala","tom":["até 3 entre: ${ST_TONES.join(', ')}"],"usar":"até 6 palavras separadas por vírgula","evitar":"até 6 palavras separadas por vírgula"}`); const c = JSON.parse(JSON.stringify(stBK())); muda(K => { K.voice = { desc: String(r.voz || K.voice.desc).slice(0, 600), tone: (r.tom || []).filter(t => ST_TONES.includes(t)).slice(0, 3), use: String(r.usar || K.voice.use).slice(0, 400), avoid: String(r.evitar || K.voice.avoid).slice(0, 400) } }); comVolta('Voz sugerida pela IA', c) } catch (e) { toast('A IA não respondeu. Tente de novo.'); stBKRender() } return }
+      case 'iconadd': case 'icondel': stKitEdit(K => { K.icons = K.icons.filter(x => x !== v); if (a === 'iconadd') K.icons.push(v) }); stBKIcons(o.querySelector('[data-b2="iconq"]')?.value); return
+      case 'tpladd': return muda(K => { if (!K.tpls.includes(v)) K.tpls.push(v) })
+      case 'tpldel': return muda(K => { K.tpls = K.tpls.filter(x => x !== v) })
+      case 'tpluse': stBKClose(); return stUseTpl(v)
+      // criador
+      case 'msair': mago = null; return stBKRender()
+      case 'mvolta': m.passo--; return stBKRender()
+      case 'mvai': if (!m.nome.trim()) { toast('Escreva o nome da marca'); o.querySelector('[data-m="nome"]')?.focus(); return } m.nome = m.nome.trim(); if (m.passo === 2 && m.sty < 0) { toast('Escolha um estilo'); return } m.passo++; stBKRender(); o.querySelector('main').scrollTop = 0; return
+      case 'msty': { m.sty = +v; const s = ST_BSTY[m.sty]; m.pal = [...ST_PALS[s[1]][1]]; m.h = s[2][0]; m.b = s[2][1]; $$('.mk-estilos button', o).forEach(x => { const on = x === bt; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)) }); return }
+      case 'mia': return magoIA(bt)
+      case 'mpal': m.pal = [...ST_PALS[+v][1]]; return refaz(o)
+      case 'mfon': [m.h, m.b] = ST_FPAIRS[+v]; return refaz(o)
+      case 'mlogo': m.logo = +v; $$('.mk-logos3 button', o).forEach(x => { x.classList.toggle('on', x === bt); x.setAttribute('aria-pressed', String(x === bt)) }); return
+      case 'mfim': return magoFim(bt)
+    }
+  })
+  // refaz só o que mudou de lugar, sem voltar a rolagem para o topo
+  const refaz = x => { const y = [x.querySelector('.mk-ajuste')?.scrollTop || 0, x.querySelector('main')?.scrollTop || 0]; stBKRender(); if (x.querySelector('.mk-ajuste')) x.querySelector('.mk-ajuste').scrollTop = y[0]; x.querySelector('main').scrollTop = y[1] }
+  o.addEventListener('input', ev => {
+    const t = ev.target, a = t.dataset.b2, v = t.dataset.v; ev.stopPropagation()
+    if (t.dataset.m && mago) { mago[t.dataset.m] = t.value; if (mago.soLogo) depois(() => { const k = t.dataset.m, p = t.selectionStart; refaz(o); const n = o.querySelector(`[data-m="${k}"]`); n.focus(); n.setSelectionRange(p, p) }, 350); return }
+    if (!a) return
+    if (a === 'cor' || a === 'corhex') {
+      let c = t.value.trim(); if (a === 'corhex') { if (c[0] !== '#') c = '#' + c; if (!/^#[0-9a-f]{6}$/i.test(c)) return } c = c.toLowerCase(); if (!sel) return
+      const [p, i] = sel, bt = o.querySelector(`[data-b="corsel"][data-v="${p}.${i}"]`); bt.querySelector('i').style.background = c; bt.querySelector('small').textContent = c.toUpperCase(); o.querySelector('.mk-roda').style.background = c
+      if (a === 'cor') o.querySelector('[data-b2="corhex"]').value = c.toUpperCase(); else o.querySelector('[data-b2="cor"]').value = c
+      depois(() => { stKitEdit(K => { if (K.pals[p]) K.pals[p].c[i] = c }); $$('.mk-fica [data-mini]', o).forEach(e => { e._w = 0; minis[+e.dataset.mini][0] = stKit() }); pintarMinis() }, 120); return
+    }
+    if (a === 'paln') return depois(() => stKitEdit(K => { K.pals[+v].n = t.value.slice(0, 40) }), 300)
+    // campos de texto: cada um com a sua espera, para um não apagar o outro
+    if (a === 'voice' || a === 'guide') { clearTimeout(t._t); t._t = setTimeout(() => stKitEdit(K => { if (a === 'voice') K.voice[v] = t.value; else K[v] = t.value }), 250); return }
+    if (a === 'fontq') { const q = norm(t.value); $$('.mk-lista section', o).forEach(s => { let n = 0; $$('button', s).forEach(x => { x.hidden = !!q && !norm(x.textContent).includes(q); if (!x.hidden) n++ }); s.hidden = !n }); return }
+    if (a === 'iconq') depois(() => stBKIcons(t.value), 200)
+  })
+  o.addEventListener('change', async ev => {
+    const t = ev.target; ev.stopPropagation()
+    if (t.dataset.b2 === 'tlock') { stKitEdit(K => { K.tplLock = (K.tplLock || []).filter(x => x !== t.dataset.v); if (t.checked) K.tplLock.push(t.dataset.v) }); toast(t.checked ? 'Quem usar este modelo só troca textos e fotos' : 'Modelo destravado'); return }
+    if (t.dataset.b2 === 'logoesc') { muda(K => { K.logos[+t.dataset.v].esc = t.checked }); return }
+    if (t.dataset.b2 === 'coladd') { const p = +t.dataset.v; muda(K => { if (!K.pals[p].c.includes(t.value)) K.pals[p].c.push(t.value) }); return }
+    if (t.dataset.b2 === 'voice' || t.dataset.b2 === 'guide') { clearTimeout(t._t); stKitEdit(K => { if (t.dataset.b2 === 'voice') K.voice[t.dataset.v] = t.value; else K[t.dataset.v] = t.value }); return }
+    if (t.classList.contains('st-bkfile')) { const fs = [...t.files], T = t.dataset.t; t.value = ''; if (fs.length) receber(fs, T) }
+  })
+  o.addEventListener('keydown', ev => {
+    if (ev.key === 'Enter' && mago && ev.target.dataset.m) { ev.preventDefault(); o.querySelector('.mk-pe .mk-pri').click() }
+    if (ev.key === 'Enter' && ev.target.dataset.b2 === 'corhex') { sel = null; setTimeout(stBKRender, 160) }
+    if (ev.key === 'Escape') { ev.stopPropagation(); ev.preventDefault(); if ($$('.mk-menu', o).some(x => !x.hidden)) fecharMenus(); else if (mago) { mago = null; stBKRender() } else if (sel || stBKFont) { sel = null; stBKFont = null; stBKRender() } else stBKClose() }
+  })
+  // soltar imagens em cima
+  const lugar = () => mago ? null : { logos: 'logos', photos: 'photos', colors: 'palphoto' }[stBKSec]
+  o.addEventListener('dragover', ev => { if (lugar() && [...(ev.dataTransfer?.types || [])].includes('Files')) { ev.preventDefault(); o.classList.add('soltando') } })
+  o.addEventListener('dragleave', ev => { if (!o.contains(ev.relatedTarget)) o.classList.remove('soltando') })
+  o.addEventListener('drop', ev => { o.classList.remove('soltando'); const l = lugar(); if (!l || !ev.dataTransfer?.files.length) return; ev.preventDefault(); ev.stopPropagation(); receber(ev.dataTransfer.files, l) })
+}
+window.stBKOpen = stBKOpen
+}
+
 }
 </script>
+<style>/* Área "Marca" do Estúdio (Incursion). Tudo começa com #studio .mk para não mexer no resto. */
+#studio .mk{top:0!important;font-family:var(--st-font-ui,"Mona Sans",system-ui,sans-serif);font-size:15px;line-height:1.45;background:var(--bg);color:var(--ink);--raio:12px}
+#studio .mk :is(button,input,textarea,select){font-family:inherit}
+#studio .mk .si{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#studio .mk :is(h2,h3,h4,p){margin:0}
+#studio .mk .sp{flex:1}
+#studio .mk button:focus-visible,#studio .mk label:focus-within:has(input[type=color]){outline:2px solid var(--ink);outline-offset:2px}
+/* botões: tira o jeito antigo do Estúdio e deixa cada um com o seu */
+#studio .mk button{display:block;height:auto;white-space:normal;letter-spacing:inherit;box-shadow:none}
+#studio .mk :is(.mk-b,.mk-pri,.mk-i,.mk-l,.mk-volta){display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:0 14px;border:0;border-radius:9px;background:var(--side);color:var(--ink);font-size:14px;font-weight:550;cursor:pointer;white-space:nowrap;transition:background .15s}
+#studio .mk .mk-b:hover,#studio .mk .mk-i:hover:not(:disabled){background:var(--hov)}
+#studio .mk .mk-pri{background:var(--acc);color:var(--on)}#studio .mk .mk-pri:hover{filter:brightness(1.1)}
+#studio .mk .g{min-height:46px;padding:0 22px;font-size:15px}
+#studio .mk .mk-i{width:34px;min-height:34px;padding:0;background:none;color:var(--mute)}#studio .mk .mk-i:hover{color:var(--ink)}#studio .mk .mk-i:disabled{opacity:.35;cursor:default}
+#studio .mk .mk-l{min-height:0;padding:0;background:none;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--mute);font-size:inherit;font-weight:500}
+#studio .mk .mk-volta{background:none;padding:0 10px;color:var(--mute)}#studio .mk .mk-volta:hover{color:var(--ink);background:var(--side)}
+#studio .mk button:disabled{cursor:default}
+/* topo */
+#studio .mk .mk-top{display:flex;align-items:center;gap:8px;min-height:62px;padding:0 20px 0 12px;border-bottom:1px solid var(--line);flex:none}
+#studio .mk .mk-ttl{font-weight:600;font-size:16px}
+#studio .mk .mk-qual{position:relative}
+#studio .mk .mk-nome{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:0;border-radius:9px;background:none;color:var(--ink);font-size:18px;font-weight:600;letter-spacing:-.015em;cursor:pointer;max-width:46vw}#studio .mk .mk-nome span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#studio .mk .mk-nome:hover{background:var(--side)}
+#studio .mk .mk-menu{position:absolute;top:calc(100% + 6px);left:0;z-index:9;min-width:270px;max-height:70vh;overflow:auto;padding:6px;border-radius:var(--raio);background:var(--side);border:1px solid var(--line);box-shadow:0 18px 44px rgba(0,0,0,.42)}#studio .mk .mk-menu[hidden]{display:none}#studio .mk .fim .mk-menu{left:auto;right:0}
+#studio .mk .mk-menu button{display:flex;justify-content:flex-start;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink);font-size:14px;text-align:left;cursor:pointer}#studio .mk .mk-menu button:hover{background:var(--hov)}
+#studio .mk .mk-menu .n{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#studio .mk .mk-menu em{margin-left:auto;font-style:normal;color:var(--mute);font-size:12.5px;font-variant-numeric:tabular-nums}
+#studio .mk .mk-menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}#studio .mk .mk-menu small{display:block;padding:6px 12px 4px;color:var(--mute);font-size:12.5px}
+#studio .mk .mk-pts{display:inline-flex}#studio .mk .mk-pts i{width:14px;height:14px;border-radius:50%;margin-left:-4px;box-shadow:0 0 0 2px var(--side)}#studio .mk .mk-pts i:first-child{margin-left:0}#studio .mk .mk-pts .oco{border:1.5px dashed var(--mute);box-shadow:none}
+/* lateral */
+#studio .mk .mk-corpo{flex:1;min-height:0;display:flex}
+#studio .mk .mk-nav{width:232px;flex:none;padding:16px 12px;display:flex;flex-direction:column;gap:2px;overflow-y:auto;border-right:1px solid var(--line)}
+#studio .mk .mk-nav button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:42px;padding:0 12px;border:0;border-radius:9px;background:none;color:var(--mute);font-size:14.5px;font-weight:500;text-align:left;cursor:pointer;flex:none}
+#studio .mk .mk-nav button:hover{color:var(--ink);background:var(--side)}#studio .mk .mk-nav .on{background:color-mix(in srgb,var(--ink) 10%,transparent)!important;color:var(--ink);font-weight:600}
+#studio .mk .mk-nav small{color:var(--mute);font-size:13px;font-weight:450}#studio .mk .mk-nav .mk-pts i{box-shadow:0 0 0 2px var(--bg)}
+/* página */
+#studio .mk .mk-main{flex:1;min-width:0;overflow-y:auto}
+#studio .mk .mk-pag{max-width:1240px;margin:0 auto;padding:30px clamp(18px,3vw,44px) 80px}
+#studio .mk .mk-tit{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}#studio .mk .mk-tit h2{font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.2}#studio .mk .mk-tit p,#studio .mk .mk-dica{color:var(--mute);margin-top:4px;text-wrap:pretty}
+#studio .mk .mk-acoes{display:flex;gap:8px;flex-wrap:wrap}
+#studio .mk h3{font-size:16px;font-weight:600;letter-spacing:-.01em;margin:32px 0 12px}
+#studio .mk .mk-dois{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;align-items:start}
+#studio .mk .mk-fica{position:sticky;top:0;display:grid;gap:14px}#studio .mk .mk-fica h3{margin:0}
+#studio .mk .mk-mini{display:block;overflow:hidden;border-radius:10px;background:var(--side);box-shadow:0 0 0 1px var(--line);pointer-events:none}#studio .mk .mk-mini .st-tpg{border-radius:0;box-shadow:none;margin:0}
+/* visão geral */
+#studio .mk .mk-falta{padding:13px 16px;margin-bottom:18px;border-radius:var(--raio);background:var(--side);color:var(--mute)}#studio .mk .mk-falta .mk-l{color:var(--ink)}
+#studio .mk .mk-prancha{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-bottom:44px}
+#studio .mk .mk-prancha>button{border:0;border-radius:16px;overflow:hidden;cursor:pointer;color:var(--ink);background:var(--side);text-align:left;padding:0;min-width:0;box-shadow:0 0 0 1px var(--line);transition:box-shadow .15s}#studio .mk .mk-prancha>button:hover{box-shadow:0 0 0 2px var(--mute)}
+#studio .mk .p-logo{grid-column:span 7;height:270px;display:grid;place-items:center;padding:30px!important}#studio .mk .p-logo2{grid-column:span 5;display:grid;place-items:center;padding:30px!important}
+#studio .mk :is(.p-logo,.p-logo2) img{max-width:min(70%,300px);max-height:200px;object-fit:contain}#studio .mk :is(.p-logo,.p-logo2) b{font-size:clamp(28px,4vw,56px);line-height:1.08;text-align:center;overflow-wrap:anywhere}#studio .mk .p-logo2 b{font-size:clamp(22px,2.6vw,38px)}
+#studio .mk .p-cores{grid-column:1/-1;height:118px;display:flex;align-items:stretch;gap:0}#studio .mk .p-cores span{display:flex;align-items:flex-end;padding:12px 14px;min-width:0}#studio .mk .p-cores em{font-style:normal;font-size:13px;font-weight:550;overflow:hidden;text-overflow:ellipsis}#studio .mk .p-cores .oco{flex:1;align-items:center;justify-content:center;color:var(--mute)}
+#studio .mk .p-letra{grid-column:span 6;display:flex;align-items:center;gap:26px;padding:22px 28px!important;min-height:170px}#studio .mk .p-letra i{font-style:normal;font-weight:700;font-size:96px;line-height:1}#studio .mk .p-letra b{display:block;font-size:23px;line-height:1.2}#studio .mk .p-letra small{display:block;margin-top:6px;font-size:14px;color:var(--mute);line-height:1.5}
+#studio .mk .p-voz{grid-column:span 6;padding:24px 28px!important;display:flex;flex-direction:column;justify-content:center;gap:10px}#studio .mk .p-voz q{quotes:none;font-size:20px;line-height:1.4;font-weight:500;letter-spacing:-.01em;text-wrap:pretty;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}#studio .mk .p-voz .oco{color:var(--mute)}#studio .mk .p-voz small{color:var(--mute);font-size:14px}
+#studio .mk .mk-prontos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px 14px;align-items:start}#studio .mk .mk-prontos button{border:0;background:none;color:var(--mute);padding:0;text-align:left;cursor:pointer;display:grid;gap:8px;font-size:14px}#studio .mk .mk-prontos button:hover{color:var(--ink)}#studio .mk .mk-prontos button:hover .mk-mini{box-shadow:0 0 0 2px var(--mute)}
+#studio .mk .mk-prontos .r0{grid-column:1/10;grid-row:1}#studio .mk .mk-prontos .r2{grid-column:10/13;grid-row:1}#studio .mk .mk-prontos .r1{grid-column:1/4;grid-row:2}#studio .mk .mk-prontos .r3{grid-column:4/8;grid-row:2}#studio .mk .mk-prontos .r4{grid-column:8/13;grid-row:2}
+/* começo */
+#studio .mk .mk-vazio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(620px,calc(100vh - 220px))}#studio .mk .mk-vazio h2{font-size:clamp(32px,4vw,50px);font-weight:620;letter-spacing:-.03em;line-height:1.06}#studio .mk .mk-vazio p{color:var(--mute);font-size:17px;line-height:1.55;margin:16px 0 26px;max-width:40ch;text-wrap:pretty}
+#studio .mk .mk-demo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start}#studio .mk .mk-demo .a{grid-column:1/-1}#studio .mk .mk-demo .b{grid-column:span 2}#studio .mk .mk-demo .c{grid-column:span 1}#studio .mk .mk-demo .d{grid-column:span 3}
+/* logos, fotos, modelos */
+#studio .mk .mk-provas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:26px}#studio .mk .mk-provas figure{margin:0}#studio .mk .mk-provas span{display:grid;place-items:center;height:190px;border-radius:14px;box-shadow:0 0 0 1px var(--line)}#studio .mk .mk-provas img{max-width:64%;max-height:140px;object-fit:contain}#studio .mk .mk-provas figcaption{margin-top:7px;color:var(--mute);font-size:13.5px}
+#studio .mk .mk-grade{display:grid;gap:14px}#studio .mk .g180{grid-template-columns:repeat(auto-fill,minmax(172px,1fr))}#studio .mk .g140{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
+#studio .mk .mk-peca{min-width:0}#studio .mk .mk-peca>div{display:flex;align-items:center;gap:4px;min-height:38px;font-size:13.5px;color:var(--mute)}#studio .mk .mk-peca>div .mk-l{color:var(--mute)}#studio .mk .mk-peca>div .mk-l:hover{color:var(--ink)}#studio .mk .mk-peca b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:var(--ink)}
+#studio .mk :is(.mk-logo,.mk-tpl,.mk-foto){display:grid;place-items:center;aspect-ratio:1;border-radius:14px;overflow:hidden;background:#ededf0;border:0;width:100%;padding:0;position:relative}#studio .mk .mk-logo img{max-width:76%;max-height:76%;object-fit:contain}
+#studio .mk .mk-tpl{background:var(--side);cursor:pointer}#studio .mk .mk-tpl:hover{background:var(--hov)}#studio .mk .mk-tpl .st-tpg{pointer-events:none}
+#studio .mk .mk-foto>img{width:100%;height:100%;object-fit:cover}#studio .mk .mk-foto .mk-i{position:absolute;right:7px;top:7px;background:rgba(0,0,0,.62);color:#fff;opacity:0}#studio .mk .mk-foto:is(:hover,:focus-within) .mk-i{opacity:1}@media(hover:none){#studio .mk .mk-foto .mk-i{opacity:1}}
+#studio .mk .mk-trava{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);cursor:pointer}
+#studio .mk .mk-solta{display:grid;justify-items:center;text-align:center;gap:4px;padding:54px 24px;border:1.5px dashed var(--line);border-radius:18px;transition:border-color .15s,background .15s}#studio .mk .mk-solta b{font-size:18px;font-weight:600}#studio .mk .mk-solta p{color:var(--mute);margin-bottom:16px}#studio .mk.soltando .mk-solta,#studio .mk.soltando .mk-main{background:var(--side);border-color:var(--ink)}
+/* cores */
+#studio .mk .mk-pal{margin-bottom:26px}#studio .mk .mk-paln{display:flex;align-items:center;gap:6px;margin-bottom:10px}#studio .mk .mk-paln input{width:260px;max-width:100%;min-height:34px;padding:0 10px;margin-left:-10px;border:1px solid transparent!important;background:transparent!important;color:var(--ink);font-size:15.5px;font-weight:600;border-radius:8px}#studio .mk .mk-paln input:is(:hover,:focus){background:var(--side)!important}
+#studio .mk .mk-cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px}
+#studio .mk .mk-cores>*{border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--mute);position:relative;display:block;border-radius:14px}
+#studio .mk .mk-cores i{display:grid;place-items:center;height:82px;border-radius:14px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 14%,transparent);transition:transform .15s}#studio .mk .mk-cores button:hover i{transform:translateY(-3px)}#studio .mk .mk-cores .on i{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+#studio .mk .mk-cores small{display:block;margin-top:7px;font-size:13px;font-variant-numeric:tabular-nums}#studio .mk .mk-cores .on small{color:var(--ink)}
+#studio .mk .mk-mais i{box-shadow:none;border:1.5px dashed var(--line)}#studio .mk .mk-mais:hover{color:var(--ink)}#studio .mk .mk-mais:hover i{border-color:var(--mute)}#studio .mk .mk-mais input,#studio .mk .mk-roda input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#studio .mk .mk-edcor{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;padding:12px;border-radius:14px;background:var(--side)}#studio .mk .mk-roda{position:relative;width:46px;height:46px;border-radius:12px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 18%,transparent);overflow:hidden}#studio .mk .mk-hex{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:13.5px}#studio .mk .mk-hex input{width:104px;min-height:38px;padding:0 10px;font-size:15px;background:var(--bg)!important}#studio .mk .mk-edcor .mk-b{background:none}
+#studio .mk .mk-ler{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}#studio .mk .mk-ler li{display:flex;align-items:center;gap:12px}#studio .mk .mk-ler span{width:54px;height:46px;border-radius:10px;display:grid;place-items:center;font-size:19px;font-weight:650;box-shadow:0 0 0 1px var(--line);flex:none}#studio .mk .mk-ler b{display:block;font-size:14px;font-weight:500}#studio .mk .mk-ler small{color:var(--mute);font-size:13px}#studio .mk .mk-ler .ruim{color:color-mix(in srgb,#f0951f 68%,var(--ink))}
+#studio .mk .mk-prontas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}#studio .mk .mk-prontas button{border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--mute);border-radius:10px}#studio .mk .mk-prontas span{display:flex;height:44px;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}#studio .mk .mk-prontas i{flex:1}#studio .mk .mk-prontas i:first-child{flex:1.6}#studio .mk .mk-prontas small{display:block;margin-top:6px;font-size:13px}#studio .mk .mk-prontas button:hover{color:var(--ink)}#studio .mk .mk-prontas .on{color:var(--ink)}#studio .mk .mk-prontas .on span{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+/* letras */
+#studio .mk .mk-letras>div{display:grid;grid-template-columns:84px minmax(0,1fr) auto;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}#studio .mk .mk-letras>div:first-child{padding-top:4px}#studio .mk .mk-letras small{color:var(--mute);font-size:13.5px}#studio .mk .mk-letras p{overflow-wrap:anywhere;min-width:0}
+#studio .mk .mk-lista{grid-column:1/-1;border-radius:14px;background:var(--side);padding:12px}#studio .mk .mk-lista>input{width:100%;min-height:40px;padding:0 14px;background:var(--bg)!important;margin-bottom:8px}#studio .mk .mk-lista>div{max-height:320px;overflow:auto}#studio .mk .mk-lista section{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}#studio .mk .mk-lista section[hidden]{display:none}#studio .mk .mk-lista h4{grid-column:1/-1;font-size:13px;font-weight:500;color:var(--mute);padding:10px 10px 4px}#studio .mk .mk-lista button{border:0;background:none;color:var(--ink);text-align:left;font-size:17px;min-height:42px;padding:0 10px;border-radius:8px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#studio .mk .mk-lista button[hidden]{display:none}#studio .mk .mk-lista button:hover{background:var(--hov)}#studio .mk .mk-lista .on{background:var(--hov);box-shadow:inset 0 0 0 1.5px var(--ink)}
+#studio .mk .mk-pares{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}#studio .mk .mk-pares button{border:0;border-radius:14px;background:var(--side);color:var(--ink);padding:16px 18px;text-align:left;cursor:pointer;display:grid;gap:5px;align-content:start}#studio .mk .mk-pares button:hover{background:var(--hov)}#studio .mk .mk-pares b{font-size:23px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#studio .mk .mk-pares span{font-size:14px;color:var(--ink);opacity:.86;line-height:1.45}#studio .mk .mk-pares small{color:var(--mute);font-size:12.5px;margin-top:5px}#studio .mk :is(.mk-pares,.mk-parzinhos) .on{box-shadow:0 0 0 2px var(--ink)}
+/* voz */
+#studio .mk .mk-form{max-width:820px;display:grid;gap:8px}#studio .mk .mk-form h3{margin:0 0 16px}#studio .mk .mk-form section+section{margin-top:26px;padding-top:30px;border-top:1px solid var(--line)}
+#studio .mk .mk-campo{display:block;margin-bottom:18px}#studio .mk .mk-campo>span{display:block;font-size:14px;font-weight:500;margin-bottom:7px}#studio .mk .mk-campo :is(input,textarea){width:100%;box-sizing:border-box;padding:11px 14px!important;min-height:44px;font-size:15px;line-height:1.5;border-radius:10px;background:var(--side)!important;border:1px solid var(--line)!important;color:var(--ink);resize:vertical;display:block}#studio .mk .mk-campo :is(input,textarea):focus{border-color:var(--mute)!important;outline:none}
+#studio .mk .mk-par{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#studio .mk .mk-tons{display:flex;flex-wrap:wrap;gap:8px}#studio .mk .mk-tons button{min-height:38px;padding:0 15px;border-radius:9px;border:0;background:var(--side);color:var(--mute);font-size:14px;font-weight:500;cursor:pointer}#studio .mk .mk-tons button:hover{color:var(--ink)}#studio .mk .mk-tons .on{background:var(--ink);color:var(--bg)!important;font-weight:600}
+/* ícones */
+#studio .mk .mk-sec+.mk-sec{margin-top:34px}#studio .mk .mk-sec h3{margin-top:0}#studio .mk .mk-busca{width:min(100%,420px);min-height:42px;padding:0 14px;margin-bottom:14px}
+#studio .mk .mk-icones{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px}#studio .mk .mk-icones .mk-dica{grid-column:1/-1;margin:0}#studio .mk .mk-icones button{aspect-ratio:1;display:grid;place-items:center;border:0;border-radius:11px;background:var(--side);color:var(--ink);padding:0;cursor:pointer}#studio .mk .mk-icones button:hover{background:var(--hov)}#studio .mk .mk-icones svg{width:23px;height:23px}
+/* criar marca */
+#studio .mk .mk-passos{list-style:none;display:flex;gap:22px;margin:0 0 0 14px;padding:0;color:var(--mute);font-size:14.5px}#studio .mk .mk-passos .on{color:var(--ink);font-weight:600}#studio .mk .mk-passos .ok{color:var(--ink);opacity:.75}
+#studio .mk .mk-mago{flex:1;min-height:0;overflow-y:auto;padding:clamp(24px,5vh,52px) clamp(18px,5vw,72px)}#studio .mk .mk-mago>h2,#studio .mk .mk-um h2{font-size:clamp(28px,3.4vw,42px);font-weight:620;letter-spacing:-.028em;line-height:1.1}#studio .mk .mk-mago>p{color:var(--mute);margin:8px 0 24px}
+#studio .mk .mk-um{max-width:620px;margin:7vh auto 0;display:grid;gap:26px}#studio .mk .mk-um input{width:100%;box-sizing:border-box;min-height:52px;padding:0 16px!important;font-size:18px;border-radius:12px;background:var(--side)!important;color:var(--ink)}#studio .mk .mk-um>input{min-height:66px;font-size:26px;font-weight:600;letter-spacing:-.01em}#studio .mk .mk-um label{display:grid;gap:8px;font-size:15px;color:var(--mute)}
+#studio .mk .mk-estilos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}#studio .mk .mk-estilos button{border:0;background:none;padding:0;color:var(--mute);cursor:pointer;text-align:left;border-radius:16px}#studio .mk .mk-estilos span{position:relative;display:grid;place-items:center;height:138px;border-radius:16px;overflow:hidden;padding:14px;box-shadow:0 0 0 1px var(--line)}#studio .mk .mk-estilos span b{font-size:26px;line-height:1.1;text-align:center;overflow-wrap:anywhere;max-width:100%}#studio .mk .mk-estilos i{position:absolute;left:0;right:0;bottom:0;height:12px}#studio .mk .mk-estilos small{display:block;margin-top:8px;font-size:14.5px;font-weight:500}#studio .mk .mk-estilos button:hover,#studio .mk .mk-estilos .on{color:var(--ink)}#studio .mk .mk-estilos .on span{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}
+#studio .mk .mk-ia{margin-top:24px!important}
+#studio .mk .aj{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);gap:44px;padding-block:28px}#studio .mk .aj h3:first-child{margin-top:0}#studio .mk .mk-ajuste .mk-prontas{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px}#studio .mk .mk-ajuste .mk-prontas span{height:34px}
+#studio .mk .mk-parzinhos{display:grid;grid-template-columns:1fr 1fr;gap:8px}#studio .mk .mk-parzinhos button{border:0;border-radius:12px;background:var(--side);color:var(--ink);padding:11px 13px;text-align:left;cursor:pointer;min-width:0}#studio .mk .mk-parzinhos button:hover{background:var(--hov)}#studio .mk .mk-parzinhos b{display:block;font-size:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#studio .mk .mk-parzinhos small{color:var(--mute);font-size:12px}
+#studio .mk .mk-logos3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}#studio .mk .mk-logos3 button{border:0;border-radius:16px;aspect-ratio:1.25;display:grid;place-items:center;cursor:pointer;overflow:hidden;box-shadow:0 0 0 1px var(--line);padding:0}#studio .mk .mk-logos3 .on{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}#studio .mk .mk-logos3 .st-tpg{background:none;box-shadow:none}
+#studio .mk .mk-verm{display:grid;grid-template-columns:1fr 1.55fr;gap:14px;align-items:start}#studio .mk .mk-verm .mk-mini:nth-child(3){grid-column:1/-1}
+#studio .mk .mk-pe{display:flex;justify-content:space-between;gap:10px;padding:14px 20px;border-top:1px solid var(--line);flex:none}
+@media(max-width:1080px){#studio .mk .mk-dois{grid-template-columns:minmax(0,1fr)}#studio .mk .mk-fica{position:static;grid-template-columns:1fr 1.7fr;align-items:start}#studio .mk .mk-fica h3{grid-column:1/-1}#studio .mk .mk-vazio{grid-template-columns:minmax(0,1fr)}#studio .mk .aj{grid-template-columns:minmax(0,1fr);gap:8px}#studio .mk .mk-ver{order:-1}}
+@media(max-width:759px){
+#studio .mk .mk-top{min-height:56px;padding:0 12px 0 4px;gap:2px}#studio .mk .mk-volta span{display:none}#studio .mk .mk-nome{font-size:16.5px;padding:0 8px}#studio .mk .mk-qual.fim .mk-pri{padding:0 12px}#studio .mk .mk-menu{position:fixed;left:10px!important;right:10px!important;top:62px;min-width:0}#studio .mk .mk-menu button{min-height:46px}
+#studio .mk .mk-corpo{flex-direction:column}#studio .mk .mk-nav{width:auto;flex-direction:row;overflow:auto hidden;border-right:0;border-bottom:1px solid var(--line);padding:8px 10px;gap:4px;scrollbar-width:none}#studio .mk .mk-nav::-webkit-scrollbar{display:none}#studio .mk .mk-nav button{min-height:40px;white-space:nowrap}#studio .mk .mk-nav :is(small,.mk-pts){display:none}
+#studio .mk .mk-pag{padding:20px 16px 70px}#studio .mk .mk-tit h2{font-size:23px}
+#studio .mk .mk-prancha>button{grid-column:1/-1}#studio .mk .p-logo{height:210px;padding:20px!important}#studio .mk .p-logo img{max-height:168px}#studio .mk .p-logo2{height:130px}#studio .mk .p-logo2 img{max-height:90px}#studio .mk .p-cores{height:96px}#studio .mk .p-cores span{padding:10px 6px}#studio .mk .p-cores em{font-size:10.5px}#studio .mk .p-letra{padding:18px 20px!important;gap:18px}#studio .mk .p-letra i{font-size:68px}#studio .mk .p-voz{padding:20px!important}#studio .mk .p-voz q{font-size:17.5px}
+#studio .mk .mk-prontos .r0{grid-column:1/-1;grid-row:auto}#studio .mk .mk-prontos .r1{grid-column:1/8;grid-row:auto}#studio .mk .mk-prontos .r2{grid-column:8/13;grid-row:auto}#studio .mk .mk-prontos .r3,#studio .mk .mk-prontos .r4{grid-column:1/-1;grid-row:auto}
+#studio .mk .mk-provas span{height:104px}#studio .mk .mk-provas img{max-height:76px}#studio .mk .g180{grid-template-columns:1fr 1fr}#studio .mk .g140{grid-template-columns:repeat(3,minmax(0,1fr))}#studio .mk .mk-cores{grid-template-columns:repeat(3,minmax(0,1fr))}#studio .mk .mk-cores i{height:70px}#studio .mk .mk-prontas{grid-template-columns:1fr 1fr}#studio .mk .mk-paln input{font-size:16px}
+#studio .mk .mk-letras>div{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}#studio .mk .mk-letras p{grid-column:1/-1;grid-row:2;font-size:min(1em,30px)}#studio .mk .mk-lista{grid-row:3}#studio .mk .mk-lista section{grid-template-columns:1fr 1fr}#studio .mk .mk-par{grid-template-columns:1fr;gap:0}#studio .mk :is(input,textarea){font-size:16px!important}#studio .mk .mk-um>input{font-size:22px!important}
+#studio .mk .mk-vazio{min-height:0;gap:30px}#studio .mk .mk-vazio .mk-b,#studio .mk .mk-vazio .mk-pri{width:100%}#studio .mk .mk-estilos{grid-template-columns:1fr 1fr;gap:14px 10px}#studio .mk .mk-estilos span{height:108px}#studio .mk .mk-estilos span b{font-size:19px}#studio .mk .mk-passos{gap:14px;margin-left:4px}#studio .mk .mk-logos3{gap:8px}#studio .mk .mk-logos3 button{aspect-ratio:1}#studio .mk .mk-logos3 .st-tpg{zoom:.68}#studio .mk .mk-pe{padding:12px 14px}#studio .mk .mk-pe .g{flex:1}#studio .mk .mk-pe span:empty{display:none}#studio .mk .mk-um{margin-top:2vh}
+}
+@media(hover:none){#studio .mk .mk-nav button:not(.on):hover{background:none;color:var(--mute)}}
+@media(prefers-reduced-motion:reduce){#studio .mk *{transition:none!important}}
+</style>
 </body>
 </html>
