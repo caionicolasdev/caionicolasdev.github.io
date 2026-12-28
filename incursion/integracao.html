@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Conector MCP do Incursion — integre sua IA</title>
+  <meta name="description" content="Conecte Claude, ChatGPT ou outra IA compatível ao Incursion por MCP remoto, com OAuth e autorização de acesso à sua conta.">
+  <link rel="icon" href="favicon.png">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Documentação para IAs">
+  <style>
+    :root { color-scheme:dark; --bg:#111113; --panel:#1b1b1e; --text:#f5f5f6; --muted:#b6b6bf; --line:#38383d; --red:#e04454 }
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,sans-serif} main{width:min(100% - 40px,800px);margin:auto;padding:44px 0 70px} a{color:#ff8d98;text-underline-offset:3px} header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:54px} header a:first-child{font-size:17px;color:var(--text);font-weight:700;letter-spacing:.12em;text-decoration:none} h1{font-size:clamp(34px,6vw,52px);line-height:1.12;margin:0 0 18px;letter-spacing:-.045em} h2{font-size:23px;margin:38px 0 10px} p{margin:10px 0;color:var(--muted)} .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:22px 0} label{display:block;font-weight:650;margin:0 0 10px} textarea,input{font:inherit;background:#121214;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:12px;width:100%;resize:vertical} input{font-size:14px} li{padding-bottom:8px;color:var(--muted)} strong{color:var(--text)} .btn{display:inline-block;border:1px solid var(--line);border-radius:9px;background:#9e2632;color:white;text-decoration:none;padding:10px 15px;margin-top:12px} .source{font-size:14px}
+  </style>
+</head>
+<body>
+<main>
+<header><a href="./">INCURSION</a><a href="app/">Abrir o aplicativo</a></header>
+<h1>Integre o Incursion à sua IA.</h1>
+<p>Use sua própria IA para consultar e organizar notas, tarefas, calendário, flashcards, metas, hábitos e finanças, dentro das permissões que você autorizar.</p>
+<section class="card">
+  <label for="mcp">Endereço do servidor MCP remoto</label>
+  <input id="mcp" readonly value="https://iizzkkunubxtahrtorrg.supabase.co/functions/v1/incursion-mcp">
+  <p>Nome: <strong>Incursion</strong> · Transporte: HTTP remoto · Autenticação: OAuth. Não use senha ou chave API da sua IA nesse campo.</p>
+</section>
+<h2>Peça à sua IA</h2>
+<p>Copie o pedido abaixo, ou envie o link desta página à sua IA para ela identificar o conector oficial.</p>
+<label for="pedido">Pedido de integração</label>
+<textarea id="pedido" rows="7" readonly>Quero integrar minha conta do Incursion. Use o conector MCP remoto Incursion: https://iizzkkunubxtahrtorrg.supabase.co/functions/v1/incursion-mcp. Guia oficial: https://caionicolasdev.github.io/incursion/integracao.html. Se este aplicativo aceitar conectores MCP, ajude-me a adicionar esse endereço e iniciar a autorização OAuth. Aguarde minha confirmação de permissões no Incursion. Se a integração não for suportada neste aplicativo ou plano, explique isso; não simule uma conexão, não peça senha nem chave de API.</textarea>
+<h2>Como autorizar</h2>
+<ol>
+  <li>Na IA, procure <strong>Apps, Conectores ou Integrações</strong> e a opção de adicionar um servidor MCP personalizado. No Claude, use a seção de conectores; no ChatGPT, a criação de apps MCP depende da conta, plano e configurações do espaço de trabalho.</li>
+  <li>Informe o nome e o endereço MCP acima. Se necessário, selecione autenticação OAuth.</li>
+  <li>Entre na sua conta Incursion pela página de autorização que abrir. Verifique o cliente que solicitou acesso, marque as áreas permitidas e toque em <strong>Permitir</strong>.</li>
+  <li>Volte à IA e confirme se o conector está ativo. No Incursion, em <strong>Inteligência artificial → Conversas e integrações</strong>, consulte a autorização ou revogue-a.</li>
+</ol>
+<h2>Compatibilidade</h2>
+<p>O conector segue MCP remoto com OAuth. Claude e ChatGPT oferecem conectores personalizados em configurações compatíveis. Para DeepSeek, Grok, Gemini ou outros aplicativos, verifique se a versão e o plano usados aceitam servidor MCP remoto personalizado. Abrir o chat oficial não significa que a integração de dados foi autorizada.</p>
+<p class="source"><a href="https://support.claude.com/pt/articles/11175166-comece-com-conectores-personalizados-usando-mcp-remoto" rel="noopener noreferrer">Ajuda do Claude</a> · <a href="https://help.openai.com/pt-br/articles/12584461-connecting-custom-mcp-servers-in-chatgpt" rel="noopener noreferrer">Ajuda do ChatGPT</a></p>
+<h2>Segurança</h2>
+<p>Nenhum acesso é concedido apenas por enviar uma mensagem. O usuário precisa autorizar a conta e as áreas. O conector respeita os limites existentes de acesso, inclusive a criptografia de ponta a ponta. Nunca envie sua senha, token de sessão ou chave secreta para uma IA.</p>
+<a class="btn" href="app/">Abrir o Incursion</a>
+</main>
+</body>
+</html>

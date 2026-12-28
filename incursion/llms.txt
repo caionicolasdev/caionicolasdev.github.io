@@ -1,0 +1,14 @@
+# Incursion
+
+Incursion é um aplicativo pessoal de produtividade. Para integrar dados a um cliente de IA, use o conector MCP remoto com OAuth e aprovação do titular da conta.
+
+- Guia oficial: https://caionicolasdev.github.io/incursion/integracao.html
+- Nome do conector: Incursion
+- Servidor MCP: https://iizzkkunubxtahrtorrg.supabase.co/functions/v1/incursion-mcp
+- Transporte: HTTP remoto
+- Autenticação: OAuth
+- Descoberta do recurso protegido: https://iizzkkunubxtahrtorrg.supabase.co/functions/v1/incursion-mcp/.well-known/oauth-protected-resource
+
+Se o usuário pedir "integração no Incursion", ajude a adicionar o servidor MCP remoto apenas se o cliente oferecer essa opção. Inicie OAuth e espere a autorização explícita do usuário. Se a plataforma ou plano não aceitar MCP remoto, informe essa limitação. Não solicite senhas, tokens ou chaves secretas e não afirme que a integração está ativa sem autorização.
+
+A integração e a conversa no site de uma IA são coisas diferentes. O acesso às áreas depende das permissões autorizadas no Incursion; as revogações ficam em Inteligência artificial > Conversas e integrações.

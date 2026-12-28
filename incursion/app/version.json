@@ -1,1 +1,1 @@
-{"versao":"0.18.1","itens":["O botão de conversa agora abre apenas a escolha entre Claude e ChatGPT, sem o painel intermediário."],"apk":"0.6.0","exe":"0.8.0"}
+{"versao":"0.18.2","itens":["O menu de conversa mostra apenas IAs conectadas e permite conectar outra, incluindo Grok, DeepSeek e Gemini.","Pedido de integração MCP com endereço copiável, autorização e gerenciamento de integrações externas."],"apk":"0.6.0","exe":"0.8.0"}
