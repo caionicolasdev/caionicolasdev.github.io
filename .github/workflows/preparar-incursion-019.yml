@@ -1,0 +1,45 @@
+name: Preparar atualização pública do Incursion 0.19.0
+on:
+  push:
+    branches: [preparar-incursion-019]
+permissions:
+  contents: write
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5614bd7176b00bf9f8482d1cdc7b62ec61583f6d
+      - name: Transferir exclusivamente os arquivos compilados públicos
+        env:
+          PACOTE: "https://sdmntprbrazilsouth.oaiusercontent.com/files/00000000-0188-920e-96d7-2f3585806c18/raw?se=2026-12-29T00%3A01%3A04Z&sp=r&sv=2026-06-06&sr=b&scid=d03f5ca8-cfdf-4747-8333-ba88b1825eab&skoid=a6356955-0ca0-4033-9150-c0c162458498&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-28T14%3A14%3A24Z&ske=2026-12-29T14%3A14%3A24Z&sks=b&skv=2026-06-06&sig=%2BFC0GLm1zpbsrpwpqNsFKgTBjGD94bCBW15QeSyAAtE%3D"
+        run: |
+          curl --fail --silent --show-error --location --retry 3 "$PACOTE" -o "$RUNNER_TEMP/incursion-019.zip"
+          echo 'c0a35b6999609b14d3955953b55345f6abbbaf51807ed379603edcc797ee339e  '"$RUNNER_TEMP/incursion-019.zip" | sha256sum -c
+          python3 - <<'PY'
+          import zipfile,os,hashlib,json,base64,pathlib
+          z=zipfile.ZipFile(pathlib.Path(os.environ['RUNNER_TEMP'])/'incursion-019.zip')
+          assert z.namelist()==['publicacao.json']
+          raw=z.read('publicacao.json')
+          assert hashlib.sha256(raw).hexdigest()=='696f6e5c299af426609d05399af90ffe15e8cb225b6009aa27526bbfdbd1fd4f'
+          j=json.loads(raw)
+          assert j['base']=='5614bd7176b00bf9f8482d1cdc7b62ec61583f6d' and len(j['entries'])==243
+          for e in j['entries']:
+              p=pathlib.Path(e['path'])
+              assert p.parts[:2]==('incursion','app') and not any(t.startswith('.') for t in p.parts)
+              data=base64.b64decode(e['content'],validate=True)
+              assert hashlib.sha256(data).hexdigest()==e['sha256']
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_bytes(data)
+          assert json.loads(pathlib.Path('incursion/app/version.json').read_text())['versao']=='0.19.0'
+          PY
+      - name: Salvar versão pronta para publicação
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add incursion/app
+          git diff --cached --stat | tail -n 2
+          git commit -m "Incursion 0.19.0: editor, agentes, produtividade e automações"
+          git push origin HEAD:refs/heads/incursion-019-pronto
