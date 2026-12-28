@@ -1,0 +1,94 @@
+Fotos usadas nas telas do Editor. Todas do Unsplash, com a licença gratuita dele,
+que permite uso comercial e mudanças: https://unsplash.com/license
+
+mulher.webp      Sergey Sokolov, https://unsplash.com/photos/a-woman-holding-a-camera-up-to-her-face-w2y8MN8ZpVo
+                 fundo retirado, preto e branco, marca da câmera apagada
+cantor.webp      https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f (fundo retirado, preto e branco)
+palco.webp       https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f
+serra.webp       https://images.unsplash.com/photo-1506744038136-46273834b3fb
+lago.webp        https://images.unsplash.com/photo-1501785888041-af3ef285b470
+fotografo.webp   https://images.unsplash.com/photo-1492691527719-9d1e07e534b4
+show.webp        https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b
+fone.webp        https://images.unsplash.com/photo-1505740420928-5e560c06d30e
+microfone.webp   https://images.unsplash.com/photo-1590602847861-f357a9332bbc
+forca.webp       https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5 (fundo retirado, preto e branco, marcas apagadas)
+relogio.webp     https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c (fundo retirado, preto e branco, marca apagada)
+trilha.webp      https://images.unsplash.com/photo-1501555088652-021faa106b9b (fundo retirado, preto e branco)
+caneta.webp      https://images.unsplash.com/photo-1455390582262-044cdead277a
+degraus.webp     https://images.unsplash.com/photo-1476480862126-209bfaa8edc8 (cortada, marca do tênis apagada)
+luvas.webp       https://images.unsplash.com/photo-1549719386-74dfcbf7dbed
+lista.webp       https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b
+mesa.webp        https://images.unsplash.com/photo-1499750310107-5fef28a66643
+sacolas.webp     https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da
+estrada.webp     https://images.unsplash.com/photo-1500530855697-b586d89ba3ee
+escalada.webp    https://images.unsplash.com/photo-1522163182402-834f871fd851
+confete.webp     https://images.unsplash.com/photo-1492684223066-81342ee5ff30
+xadrez.webp      https://images.unsplash.com/photo-1529699211952-734e80c4d42b
+largada.webp     https://images.unsplash.com/photo-1461896836934-ffe607ba8211
+corredores.webp  https://images.unsplash.com/photo-1552674605-db6ffd4facb5
+claquete.webp    https://images.unsplash.com/photo-1485846234645-a62644f84728
+fone-corte.webp  https://images.unsplash.com/photo-1505740420928-5e560c06d30e (fundo retirado, preto e branco)
+
+Nenhum rosto aparece por inteiro, de propósito: a licença da foto não inclui
+autorização de quem aparece nela.
+
+Vozes em voz/amostra-*.mp3: feitas pelo computador com o Pokka TTS Mini (licença Apache 2.0, https://github.com/bgub/pokka)
+e o Mimi, da Kyutai (CC BY 4.0). As vozes foram inventadas com o VoxCPM2 (Apache 2.0) e não são de nenhuma pessoa.
+As outras vozes em voz/*.mp3 (as dos modelos prontos): feitas pelo computador com o VoxCPM2 (licença Apache 2.0),
+https://huggingface.co/openbmb/VoxCPM2, duas vozes inventadas por descrição. Não são a voz de ninguém.
+
+Legenda no aparelho (src/lib/ouvido): Whisper, da OpenAI (MIT), https://github.com/openai/whisper
+Arquivos ONNX: https://huggingface.co/onnx-community/whisper-base_timestamped e https://huggingface.co/onnx-community/whisper-small_timestamped
+Foto em 3D (src/lib/edicao/foto3d.ts): Depth Anything V2 Small (Apache 2.0), https://github.com/DepthAnything/Depth-Anything-V2
+Arquivo ONNX: https://huggingface.co/onnx-community/depth-anything-v2-small
+Recorte caprichado de fotos (src/lib/edicao/fino.ts): ORMBG, de Maxim Schirrmacher (Apache 2.0), https://huggingface.co/schirrmacher/ormbg
+Arquivo ONNX: https://huggingface.co/onnx-community/ormbg-ONNX
+GIF: gifenc, de Matt DesLauriers (MIT), https://github.com/mattdesl/gifenc
+
+Exemplo de edit de carro (cortadas em pé, placas, marcas e letreiros apagados):
+carro-garagem.webp   https://images.unsplash.com/photo-1492144534655-ae79c964c9d7
+carro-lanterna.webp  https://images.unsplash.com/photo-1493238792000-8113da705763
+carro-azul.webp      https://images.unsplash.com/photo-1502877338535-766e1452684a
+carro-asfalto.webp   https://images.unsplash.com/photo-1503376780353-7e6692767b70
+carro-viaduto.webp   https://images.unsplash.com/photo-1504215680853-026ed2a45def
+carro-mata.webp      https://images.unsplash.com/photo-1525609004556-c46c7d6cf023
+carro-deserto.webp   https://images.unsplash.com/photo-1552519507-da3b142c6e3d
+carro-frente.webp    https://images.unsplash.com/photo-1494976388531-d1058494cdd8
+A letra do exemplo foi escrita para o app. A música vem do banco (public/banco/CREDITOS.txt).
+
+Fotos dos edits prontos (Unsplash, licença https://unsplash.com/license):
+edit-futebol-1.webp   https://images.unsplash.com/photo-1508087625439-de3978963553
+edit-futebol-2.webp   https://images.unsplash.com/photo-1606925797300-0b35e9d1794e
+edit-futebol-3.webp   https://images.unsplash.com/photo-1618787113620-fc01359c1c78
+edit-futebol-4.webp   https://images.unsplash.com/photo-1543351611-58f69d7c1781
+edit-anime-1.webp   https://images.unsplash.com/photo-1601042879364-f3947d3f9c16
+edit-anime-2.webp   https://images.unsplash.com/photo-1534214526114-0ea4d47b04f2
+edit-anime-3.webp   https://images.unsplash.com/photo-1493515322954-4fa727e97985
+edit-anime-4.webp   https://images.unsplash.com/photo-1498036882173-b41c28a8ba34
+edit-flow-1.webp   https://images.unsplash.com/photo-1569135579442-d37b7a0ea74e
+edit-flow-2.webp   https://images.unsplash.com/photo-1520045892732-304bc3ac5d8e
+edit-flow-3.webp   https://images.unsplash.com/photo-1517124792960-0f4701b9bd20
+edit-flow-4.webp   https://images.unsplash.com/photo-1547447134-cd3f5c716030
+edit-cinema-1.webp   https://images.unsplash.com/photo-1608126199278-50a5f584dbdd
+edit-cinema-2.webp   https://images.unsplash.com/photo-1617195737496-bc30194e3a19
+edit-cinema-3.webp   https://images.unsplash.com/photo-1578429827733-272eb6d7972e
+edit-cinema-4.webp   https://images.unsplash.com/photo-1707340733209-d8adf5ad25e6
+edit-treino-1.webp   https://images.unsplash.com/photo-1526506118085-60ce8714f8c5
+edit-treino-2.webp   https://images.unsplash.com/photo-1576678927484-cc907957088c
+edit-treino-3.webp   https://images.unsplash.com/photo-1590487988256-9ed24133863e
+edit-treino-4.webp   https://images.unsplash.com/photo-1571902943202-507ec2618e8f
+edit-viagem-1.webp   https://images.unsplash.com/photo-1500835556837-99ac94a94552
+edit-viagem-2.webp   https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1
+edit-viagem-3.webp   https://images.unsplash.com/photo-1504150558240-0b4fd8946624
+edit-viagem-4.webp   https://images.unsplash.com/photo-1663647212123-fddba05b308f
+edit-antes-1.webp   https://images.unsplash.com/photo-1444419988131-046ed4e5ffd6
+edit-antes-2.webp   https://images.unsplash.com/photo-1554995207-c18c203602cb
+edit-antes-3.webp   https://images.unsplash.com/photo-1618832515490-e181c4794a45
+edit-antes-4.webp   https://images.unsplash.com/photo-1502005097973-6a7082348e28
+edit-moda-1.webp   https://images.unsplash.com/photo-1611955874253-78c6c3959c41
+edit-moda-2.webp   https://images.unsplash.com/photo-1614676471928-2ed0ad1061a4
+edit-moda-3.webp   https://images.unsplash.com/photo-1520642562576-6a502ae45fc8
+edit-moda-4.webp   https://images.unsplash.com/photo-1617178388553-a9d022974a5c
+edit-colagem-1.webp   https://images.unsplash.com/photo-1516483638261-f4dbaf036963
+edit-colagem-2.webp   https://images.unsplash.com/photo-1501785888041-af3ef285b470
+edit-colagem-3.webp   https://images.unsplash.com/photo-1469854523086-cc02fe5d8800

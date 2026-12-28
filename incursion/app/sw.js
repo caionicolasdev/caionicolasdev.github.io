@@ -15,6 +15,7 @@ self.addEventListener('fetch', e => {
   if (r.method !== 'GET' || u.origin !== RAIZ.origin || !u.pathname.startsWith(RAIZ.pathname) || r.headers.has('range')) return
   const cam = u.pathname.slice(RAIZ.pathname.length)
   if (cam === 'version.json' || cam === 'sw.js') return // sempre da rede
+  if (cam.startsWith('motores/voz/')) return // 138 MB: o Editor guarda por conta própria (src/lib/voz/falar.ts)
   if (r.mode === 'navigate') {
     // página: rede primeiro, para pegar a versão nova; sem internet, a guardada. O Estúdio tem a página dele.
     const chave = new URL(cam === '' || cam === 'index.html' ? 'index.html' : cam, RAIZ).href
