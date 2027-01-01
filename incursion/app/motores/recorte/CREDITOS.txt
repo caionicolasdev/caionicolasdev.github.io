@@ -1,3 +1,4 @@
 Editor de video do Incursion: partes de terceiros
 MediaPipe Tasks Vision e modelo Selfie Segmenter (Google, Apache-2.0), sem o envio de estatistica de uso: https://github.com/google-ai-edge/mediapipe
-Mediabunny (MPL-2.0), sem alteracoes: https://github.com/Vanilagy/mediabunny
+Mediabunny e as extensoes de AAC, MP3 e AC-3 (MPL-2.0), sem alteracoes: https://github.com/Vanilagy/mediabunny
+Essas extensoes usam FFmpeg (LGPL-2.1, https://ffmpeg.org) e LAME (LGPL-2.0, https://lame.sourceforge.io)

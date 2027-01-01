@@ -1,0 +1,6 @@
+Voz do Incursion: partes de terceiros
+Pokka TTS Mini, motor e modelo (Apache-2.0): https://github.com/bgub/pokka
+O Pokka usa o Mimi, da Kyutai (CC-BY-4.0): https://huggingface.co/kyutai/mimi
+Vozes criadas com o VoxCPM2 (OpenBMB, Apache-2.0) a partir de descricoes escritas. Nao sao a voz de nenhuma pessoa: https://github.com/OpenBMB/VoxCPM
+ONNX Runtime Web (Microsoft, MIT), usado na legenda automatica: https://github.com/microsoft/onnxruntime
+Licencas: https://www.apache.org/licenses/LICENSE-2.0 e https://creativecommons.org/licenses/by/4.0/
