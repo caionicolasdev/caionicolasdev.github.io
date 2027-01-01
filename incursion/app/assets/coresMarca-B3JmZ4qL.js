@@ -1,0 +1,1 @@
+const a=[["Texto","var(--tx-1)"],["Cinza","var(--tx-3)"],["Areia","#b9a27a"],["Terra","#c9807c"],["Folha","#8fa38d"],["Céu","#8b9db3"],["Uva","#a18fae"],["Vermelho","var(--ac-400)"]],r=e=>a.some(o=>o[1]===e)?a:[...a,["A de agora",e]];export{a as C,r as c};
