@@ -9,6 +9,8 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
   await self.clients.claim()
 })()))
 
+// ignoreVary: com "Vary: Origin", o script da página não achava o arquivo que o próprio app guardou, e sem internet nada abria
+const achar = x => caches.match(x, { ignoreVary: true })
 const guardar = async (caixa, chave, res) => { if (res.status !== 200 || res.type === 'opaque') return; const cp = res.clone(); try { await (await caches.open(caixa)).put(chave, cp) } catch { /* sem espaço */ } }
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url)
@@ -20,11 +22,11 @@ self.addEventListener('fetch', e => {
     // página: rede primeiro, para pegar a versão nova; sem internet, a guardada. O Estúdio tem a página dele.
     const chave = new URL(cam === '' || cam === 'index.html' ? 'index.html' : cam, RAIZ).href
     const caixa = chave.endsWith('/estudio/index.html') ? FIXO : APP
-    e.respondWith(fetch(r).then(res => { void guardar(caixa, chave, res); return res }).catch(async () => (await caches.match(chave)) || (caixa === APP && (await caches.match(new URL('index.html', RAIZ).href))) || Response.error()))
+    e.respondWith(fetch(r).then(res => { void guardar(caixa, chave, res); return res }).catch(async () => (await achar(chave)) || (caixa === APP && (await achar(new URL('index.html', RAIZ).href))) || Response.error()))
     return
   }
   // nome com código da versão: o que está guardado vale sempre
-  if (cam.startsWith('assets/')) { e.respondWith(caches.match(r).then(h => h || fetch(r).then(res => { void guardar(APP, r, res); return res }))); return }
+  if (cam.startsWith('assets/')) { e.respondWith(achar(r).then(h => h || fetch(r).then(res => { void guardar(APP, r, res); return res }))); return }
   // resto (Estúdio, fontes, motores): mostra o guardado na hora e atualiza por trás
-  e.respondWith(caches.match(r).then(h => { const rede = fetch(r).then(res => { void guardar(FIXO, r, res); return res }); if (h) { rede.catch(() => {}); return h } return rede }))
+  e.respondWith(achar(r).then(h => { const rede = fetch(r).then(res => { void guardar(FIXO, r, res); return res }); if (h) { rede.catch(() => {}); return h } return rede }))
 })
